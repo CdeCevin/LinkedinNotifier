@@ -37014,5 +37014,38 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "El stack principal no es compatible (Microsoft Azure, Azure Data Factory, Azure Synapse Analytics, Azure Databricks, PySpark)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-data-platform-engineer-microsoft-fabric-at-applaudo-4495879245",
+        "titulo": "Senior Data Platform Engineer (Microsoft Fabric)",
+        "empresa": "Applaudo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-11-28 22:09:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/data-integration-engineer-microsoft-fabric-at-applaudo-4495864112",
+        "titulo": "Data Integration Engineer (Microsoft Fabric)",
+        "empresa": "Applaudo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-11-28 22:10:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'English proficiency'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/backend-developer-python-django-hedgeapple-remote",
+        "titulo": "Back-end Developer (Python/Django)",
+        "empresa": "HedgeApple",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-11-28 22:10:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
     }
 ]
