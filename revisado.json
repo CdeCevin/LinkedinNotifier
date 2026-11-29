@@ -37047,5 +37047,27 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/agentic-gcp-devops-engineer-remote-latin-america-at-fullstack-4480505821",
+        "titulo": "Agentic GCP DevOps Engineer - Remote - Latin America",
+        "empresa": "FullStack",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-11-29 22:10:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Advanced English'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-de-estrategia-y-proyectos-quilicura-en-santiago-quilicura-8F105C21B543442961373E686DCF3405",
+        "titulo": "Ingeniero/a de Estrategia y Proyectos",
+        "empresa": "XinerLink",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-11-29 22:10:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
