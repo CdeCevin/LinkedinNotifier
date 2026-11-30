@@ -37069,5 +37069,104 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-agent-engineer-remote-rancagua-at-blacksmith-agency-4496046268",
+        "titulo": "AI Agent Engineer (Remote, Rancagua)",
+        "empresa": "Blacksmith Agency",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-11-30 04:14:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-despachador-operaciones-distribucion-base-antofagasta-en-santiago-vitacura-690DC18318A9FD4D61373E686DCF3405",
+        "titulo": "Despachador Operaciones Distribución base Antofagasta",
+        "empresa": "People GO",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-11-30 04:14:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-conexiones-base-san-bernardo-en-san-bernardo-32AE37EA8EB8B38B61373E686DCF3405",
+        "titulo": "Analista de Conexiones base San Bernardo",
+        "empresa": "People GO",
+        "fuente": "Computrabajo",
+        "ubicacion": "San Bernardo, R.Metropolitana",
+        "fecha": "2026-11-30 04:14:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-perdidas-base-antofagasta-en-talca-DB8346FCE8B25F4E61373E686DCF3405",
+        "titulo": "Analista de Pérdidas base Antofagasta",
+        "empresa": "People GO",
+        "fuente": "Computrabajo",
+        "ubicacion": "Talca, Maule",
+        "fecha": "2026-11-30 04:14:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-cierre-de-obras-y-permisos-base-iquique-en-iquique-87C77CB47EFDEFF161373E686DCF3405",
+        "titulo": "Analista Cierre de Obras y Permisos base Iquique",
+        "empresa": "People GO",
+        "fuente": "Computrabajo",
+        "ubicacion": "Iquique, Tarapacá",
+        "fecha": "2026-11-30 04:14:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ai-offer-aechromium-1796002364088-en-chile-chico-AA17A083303C76E961373E686DCF3405",
+        "titulo": "AI Offer aechromium 1796002364088",
+        "empresa": "CTBJ Company EN500",
+        "fuente": "Computrabajo",
+        "ubicacion": "Chile Chico, Aysén del Gral. C. Ibañez del Campo",
+        "fecha": "2026-11-30 04:14:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Chile Chico, Aysén del Gral. C. Ibañez del Campo)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-soporte-boleta-calama-en-calama-6789BA0BFAF4693261373E686DCF3405",
+        "titulo": "Analista Soporte / Boleta",
+        "empresa": "Stefanini Chile S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Calama, Antofagasta",
+        "fecha": "2026-11-30 04:14:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ai-offer-aemobileadaptativechromium-1795790148040-en-chile-chico-5A19DA8BCA472E6561373E686DCF3405",
+        "titulo": "AI Offer aemobileadaptativechromium 1795790148040",
+        "empresa": "CTBJ Company EN500",
+        "fuente": "Computrabajo",
+        "ubicacion": "Chile Chico, Aysén del Gral. C. Ibañez del Campo",
+        "fecha": "2026-11-30 04:15:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-qa-confidencial-aechromium-1795788476560-en-chile-chico-81EDD9668FBAE9D361373E686DCF3405",
+        "titulo": "QA Confidencial aechromium 1795788476560",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Chile Chico, Aysén del Gral. C. Ibañez del Campo",
+        "fecha": "2026-11-30 04:15:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Chile Chico, Aysén del Gral. C. Ibañez del Campo)"
     }
 ]
