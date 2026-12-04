@@ -40103,5 +40103,273 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Antofagasta)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-back-end-junior-at-empresa-confidencial-4498532845",
+        "titulo": "Desarrollador Back-end Junior",
+        "empresa": "Empresa Confidencial",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-04 15:57:31",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Back-end Junior en Las Condes enfocado en Node.js y AWS, interesante para el candidato por su experiencia previa backend y con Node.js.",
+        "avisos": [
+            "Hibrido en Santiago (Las Condes): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: AWS Lambda, AWS API Gateway, AWS S3, Botmaker"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero de estudiosprovidencia-en-santiago-providencia-F67ABC86DD176D7A61373E686DCF3405",
+        "titulo": "Ingeniero de Estudios/Providencia",
+        "empresa": "Achs Servicios",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-renta-de-vehiculos-en-linares-en-linares-29966BFFEAA114EB61373E686DCF3405",
+        "titulo": "Ejecutivo Renta de Vehículos en Linares!",
+        "empresa": "Holding Grupo Firma ( GF SYSTEM )",
+        "fuente": "Computrabajo",
+        "ubicacion": "Linares, Maule",
+        "fecha": "2026-12-04 15:57:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-produccion-tecnico-electrico-o-electronico-en-san-bernardo-4BB6F6CE733E7A3E61373E686DCF3405",
+        "titulo": "jefe producción",
+        "empresa": "MEE SA",
+        "fuente": "Computrabajo",
+        "ubicacion": "San Bernardo, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-desarrollo-software-con-ia-en-santiago-centro-A6BE80E7A6650B4461373E686DCF3405",
+        "titulo": "Especialista Desarrollo Software con IA",
+        "empresa": "SONDA S A",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:40",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-multiskill-1-chillan-en-concepcion-61AFD1D9F231CBF261373E686DCF3405",
+        "titulo": "Multiskill #1",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Concepción, Bíobío",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-profesional-disponibilidad-6-meses-en-santiago-pudahuel-0EDF47F6FAD9E79F61373E686DCF3405",
+        "titulo": "Práctica Profesional",
+        "empresa": "SOCIEDAD COMERCIALIZADORA DE PRODUCTOS AL DETALLE SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-o-ingenieroa-de-servicio-mantenimiento-de-camiones-pesados-en-quilicura-en-santiago-quilicura-3E34BC9ECECC976161373E686DCF3405",
+        "titulo": "Técnico/a o Ingeniero/a de Servicio",
+        "empresa": "Kovacic Talent Group",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-especialista-cctv-mineria-proceso-de-licitacion-en-calama-60E8BEE63BACA33861373E686DCF3405",
+        "titulo": "Ingeniero/a Especialista CCTV Minería (Proceso de Licitación)",
+        "empresa": "PSINet.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Calama, Antofagasta",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-n2-reemplazo-2-semanas-en-santiago-quilicura-82B6DD2DB1A006ED61373E686DCF3405",
+        "titulo": "Soporte N2 — Reemplazo 2 semanas",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-o-ingeniero-en-informatica-para-mesa-de-ayuda-900000-con-o-sin-experiencia-conchalisantiago-centro-en-santiago-centro-5BD76E74F1A44D1A61373E686DCF3405",
+        "titulo": "Técnico o ingeniero en informática para Mesa de Ayuda $900.000 con o sin experiencia",
+        "empresa": "XinerLink",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Mesa de Ayuda'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-d-b-a----postgresql-en-santiago-independencia-4C2E8D751091738761373E686DCF3405",
+        "titulo": "D B A       Postgresql",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Independencia, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-it-data-center-huechuraba-turnos-rotativos-en-santiago-huechuraba-28AE4C2CDDA7424D61373E686DCF3405",
+        "titulo": "Operador IT Data Center",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reemplazo-bodeguero-22-dias-antofagasta-750000-5x2-en-antofagasta-30AA104F0CCB9B2A61373E686DCF3405",
+        "titulo": "Reemplazo Bodeguero / 22 días / Antofagasta/ $750.000",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-mesa-tecnica-cor-reemplazo-pre-y-post-natal-conchali-en-santiago-conchali-FBD34EA4E485B90B61373E686DCF3405",
+        "titulo": "Operador/a Mesa Técnica COR (Reemplazo Pre y Post Natal)",
+        "empresa": "XinerLink",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - conchalí, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-auxiliar-de-campo-geologia-exploraciones-14x14-1650000-en-coyhaique-D9F84D0FA04DB1D861373E686DCF3405",
+        "titulo": "Técnico Auxiliar de campo Geología exploraciones / 14x14 / $1.650.000",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Coyhaique, Aysén del Gral. C. Ibañez del Campo",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-de-seguridad-quilicura-en-santiago-quilicura-3CDEBB754AF0C94E61373E686DCF3405",
+        "titulo": "Coordinador de Seguridad / Quilicura",
+        "empresa": "Randstad",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-digitador-administrativo-en-la-union-37A04877AAD59C3261373E686DCF3405",
+        "titulo": "Digitador administrativo",
+        "empresa": "Randstad",
+        "fuente": "Computrabajo",
+        "ubicacion": "La Unión, Los Ríos",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisora-de-experiencia-y-atencion-integral-al-paciente-osorno-en-osorno-097C94C1C50E244A61373E686DCF3405",
+        "titulo": "Supervisor/a de Experiencia y Atención Integral al Paciente / Osorno",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Osorno, Los Lagos",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Osorno, Los Lagos)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-fullstack-senior-aws-3943870",
+        "titulo": "Desarrollador Fullstack Senior AWS",
+        "empresa": "Ryc consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-en-data-y-bi-disponibilidad-6-meses-3944028",
+        "titulo": "Práctica profesional en Data y BI,",
+        "empresa": "Empresa confidencial",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-04 15:57:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-de-desarrollo-de-software-net-3943877",
+        "titulo": "Ingeniero/a de Desarrollo de Software .NET",
+        "empresa": "Ps grupo",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-04 15:58:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-wireless-wifi-meraki-aruba-3944060",
+        "titulo": "Ingeniero Wireless / WiFi – Meraki",
+        "empresa": "Esai trade",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-04 15:58:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/buscamos-ingeniero-senior-fortinet-sd-wan-3944062",
+        "titulo": "¡Buscamos Ingeniero Senior Fortinet / SD-WAN!",
+        "empresa": "Esai trade",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-04 15:58:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
