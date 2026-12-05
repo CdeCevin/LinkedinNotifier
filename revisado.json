@@ -40591,5 +40591,159 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "El stack principal no es compatible (Angular, PostgreSQL, Flutter)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-full-stack-senior-java-at-eva-learning-4496120622",
+        "titulo": "Desarrollador/a Full Stack Senior JAVA",
+        "empresa": "EVA-Learning",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/developer-zendesk-senior-hibrido-%E2%80%93-santiago-de-chile-at-del-mar-technology-group-4498548906",
+        "titulo": "Developer Zendesk Senior - Hibrido – Santiago de Chile",
+        "empresa": "Del Mar Technology Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-full-stack-engineer-python-react-remote-latin-america-at-fullstack-4490502033",
+        "titulo": "Senior Full Stack Engineer - Python & React - Remote - Latin America",
+        "empresa": "FullStack",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-de-integraciones-at-it-hunter-4497540506",
+        "titulo": "Líder Técnico de Integraciones",
+        "empresa": "IT Hunter",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-security-engineer-internet-scanning-detection-at-securityscorecard-4496142327",
+        "titulo": "Senior Security Engineer, Internet Scanning & Detection",
+        "empresa": "SecurityScorecard",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-ubicaci%C3%B3n-chile-regi%C3%B3n-metropolitana-at-proyectum-chile-4497544405",
+        "titulo": "Líder Técnico_Ubicación Chile, Región Metropolitana",
+        "empresa": "Proyectum Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/data-engineer-semisenior-at-conkord-4498519826",
+        "titulo": "Data engineer Semisenior",
+        "empresa": "CONKORD",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semisenior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-lead-specialist-at-ey-4452594866",
+        "titulo": "AI Lead Specialist",
+        "empresa": "EY",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-05 09:02:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/application-architect-%E2%80%93-institutional-systems-integration-specialist-at-applaudo-4498240702",
+        "titulo": "Application Architect – Institutional Systems Integration Specialist",
+        "empresa": "Applaudo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 09:02:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Architect'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/arquitecto-a-backend-at-smu-s-a-unimarc-m10-alvi-y-super10-4494867716",
+        "titulo": "Arquitecto(a) Backend",
+        "empresa": "SMU S.A. (Unimarc, M10, Alvi, y Super10)",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-05 09:02:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Arquitecto'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-architect-at-applaudo-4498230546",
+        "titulo": "AI Architect",
+        "empresa": "Applaudo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 09:02:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Architect'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-it-en-santiago-las-condes-64806D9FD183699A61373E686DCF3405",
+        "titulo": "Técnico de Soporte IT",
+        "empresa": "CUSHMAN & WAKEFIELD CHILE NEGOCIOS INMOBILIARIOS LTDA.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-05 09:02:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-desarrollador-de-software-3944499",
+        "titulo": "Ingeniero Desarrollador de Software",
+        "empresa": "Empresa de servicios",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-05 09:02:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-civil-informatico-3944500",
+        "titulo": "Ingeniero Civil Informático",
+        "empresa": "Empresa de servicios",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-05 09:02:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
     }
 ]
