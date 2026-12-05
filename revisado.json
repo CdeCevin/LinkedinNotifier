@@ -40745,5 +40745,38 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-sap-abap-senior-at-factorit-4496360127",
+        "titulo": "Desarrollador SAP ABAP Senior",
+        "empresa": "FactorIT",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-05 17:58:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/arquitecto-ingeniero-senior-de-infraestructura-y-migracion-magnet-santiago",
+        "titulo": "Arquitecto / Ingeniero Senior de Infraestructura y Migración",
+        "empresa": "Magnet",
+        "fuente": "Get on Board",
+        "ubicacion": "Presencial - Chile",
+        "fecha": "2026-12-05 17:58:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/jefe-de-tecnologia-integraciones-y-transformacion-digital-3944520",
+        "titulo": "Jefe de Tecnología, Integraciones y Transformación",
+        "empresa": "Importadora lavin perfumes ltda",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Iquique",
+        "fecha": "2026-12-05 17:58:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Jefe'"
     }
 ]
