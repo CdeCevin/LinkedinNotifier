@@ -40778,5 +40778,155 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Jefe'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/dev-back-end-java-spring-at-vr-group-chile-4496168809",
+        "titulo": "DEV Back-End (Java - Spring)",
+        "empresa": "VR Group Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-06 08:53:12",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Back-End con Spring Boot en modalidad remota, interesante para el candidato por su experiencia en desarrollo backend y APIs REST, aunque requiere incorporar tecnologías como Spring Boot y AWS.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: SonarQube, AWS, Quarkus, Jira"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-fullstack-python-at-experis-chile-4498546152",
+        "titulo": "Desarrollador(a) Fullstack Python",
+        "empresa": "Experis Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Provincia de Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Provincia de Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-laravel-developer-%2B-react-latin-america-remote-at-bluelight-4498861060",
+        "titulo": "Senior Laravel Developer + React -  Latin America, Remote",
+        "empresa": "Bluelight",
+        "fuente": "LinkedIn",
+        "ubicacion": "Concepcion, Biobío Region, Chile",
+        "fecha": "2026-12-06 08:53:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-ai-native-software-engineer-at-vehmax-4498878830",
+        "titulo": "Senior AI-Native Software Engineer",
+        "empresa": "Vehmax",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/principal-software-engineer-at-zerofox-4497564618",
+        "titulo": "Principal Software Engineer",
+        "empresa": "ZeroFox",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Principal'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-microsoft-dynamics-epplus-at-grupoexpro-4496105817",
+        "titulo": "Desarrollador Microsoft Dynamics/EPPLUS",
+        "empresa": "GrupoExpro",
+        "fuente": "LinkedIn",
+        "ubicacion": "Providencia, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Providencia, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-python-full-stack-developer-javascript-reactjs-at-epam-systems-4497505860",
+        "titulo": "Senior Python Full-Stack Developer (JavaScript, ReactJS)",
+        "empresa": "EPAM Systems",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-06 08:53:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/frontend-developer-vtex-at-amaris-consulting-part-of-mantu-4496119451",
+        "titulo": "Frontend Developer VTEX",
+        "empresa": "Amaris Consulting  | Part of Mantu",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/lead-python-full-stack-developer-javascript-reactjs-at-epam-systems-4497528002",
+        "titulo": "Lead Python Full-Stack Developer (JavaScript, ReactJS)",
+        "empresa": "EPAM Systems",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-06 08:53:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-ia-at-salfa-rent-4497586176",
+        "titulo": "Ingeniero IA",
+        "empresa": "Salfa Rent",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-gcp-at-deloitte-4440863061",
+        "titulo": "AI Engineer GCP",
+        "empresa": "Deloitte",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:48",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de AI Engineer GCP en Deloitte para desarrollar soluciones de IA Generativa y APIs backend, interesante por la experiencia del candidato en integración de IA y desarrollo backend.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Google Cloud, Vertex AI, FastAPI, LangChain, LangGraph"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-loop-engineer-at-searchapi-4498942123",
+        "titulo": "AI Loop Engineer",
+        "empresa": "SearchApi",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-06 08:53:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/consultor-de-sap-abap-at-softtek-4496145750",
+        "titulo": "Consultor de SAP ABAP",
+        "empresa": "Softtek",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 08:53:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
     }
 ]
