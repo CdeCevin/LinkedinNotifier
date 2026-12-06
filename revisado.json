@@ -40928,5 +40928,93 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-remote-santiago-at-blacksmith-agency-4498909971",
+        "titulo": "AI Engineer (Remote, Santiago)",
+        "empresa": "Blacksmith Agency",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-06 17:53:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/forward-deployed-engineer-at-telepatia-4497799587",
+        "titulo": "Forward Deployed Engineer",
+        "empresa": "Telepatia",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 17:53:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'English proficiency'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-%E2%80%93-forward-deployed-at-prosue%C3%B1os-acquired-by-betterfly-com-4497339457",
+        "titulo": "AI Engineer – Forward Deployed",
+        "empresa": "ProSueños (acquired by Betterfly.com)",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 17:53:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido con 3 dias presenciales en Santiago"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-search-engineer-at-searchapi-4498930421",
+        "titulo": "AI Search Engineer",
+        "empresa": "SearchApi",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-06 17:53:48",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-rpa-semi-senior-senior-ssr-sr-at-sms-sudam%C3%A9rica-4497572132",
+        "titulo": "Desarrollador RPA Semi Senior / Senior (SSR/SR)",
+        "empresa": "SMS Sudamérica",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 17:53:48",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/python-react-full-stack-developer-remote-work-ref%23301542-at-bairesdev-4497010722",
+        "titulo": "Python React Full Stack Developer - Remote work | REF#301542",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 17:53:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-flutter-node-js-engineer-remote-work-at-bairesdev-4497345178",
+        "titulo": "Senior Flutter & Node.js Engineer - Remote Work",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 17:53:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/python-fastapi-react-developer-remote-work-ref%23300798-at-bairesdev-4451960165",
+        "titulo": "Python FastAPI React Developer - Remote work | REF#300798",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-06 17:53:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
     }
 ]
