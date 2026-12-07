@@ -41016,5 +41016,63 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/dev-backend-java-at-vr-group-chile-4496414672",
+        "titulo": "DEV Backend (Java)",
+        "empresa": "VR Group Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-07 01:13:37",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Vacante de Desarrollador Backend (Java) en modalidad remota que podría interesarle por su experiencia en desarrollo backend, APIs REST y bases de datos, además de incluir Java en su stack y ofrecer trabajo desde Chile.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: SonarQube, Spring, Spring Boot, Quarkus, AWS"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-procesamiento-de-documentos-jpg-a-word-y-pdf-en-santiago-vitacura-CDD26AF8567661BB61373E686DCF3405",
+        "titulo": "Asistente de Procesamiento de Documentos – JPG a Word y PDF",
+        "empresa": "Guzta Gastronomía Limitada",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-07 01:13:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-digitalizacion-y-preparacion-de-documentos-en-santiago-vitacura-398A319B391B799C61373E686DCF3405",
+        "titulo": "Asistente Administrativo – Digitalización y Preparación de Documentos",
+        "empresa": "Guzta Gastronomía Limitada",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-07 01:13:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practicante-desarrollo-ar-vr-unity-unreal-godot-hublab-3733008",
+        "titulo": "Practicante Desarrollo AR/VR (Unity / Unreal",
+        "empresa": "Virtualizar",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Valparaíso",
+        "fecha": "2026-12-07 01:13:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Practicante'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-programador-desarrollo-de-software-programa-hublab-2011160",
+        "titulo": "Practica Profesional Programador desarrollo de software",
+        "empresa": "Virtualizar",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Valparaíso",
+        "fecha": "2026-12-07 01:13:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Practica'"
     }
 ]
