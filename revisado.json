@@ -42102,5 +42102,150 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-fullstack-presencial-puente-alto-at-sonda-4499284418",
+        "titulo": "Desarrollador Fullstack - Presencial Puente Alto",
+        "empresa": "SONDA",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-08 11:53:19",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Fullstack presencial en Puente Alto para SONDA, que podría interesar al candidato por su experiencia en desarrollo backend, APIs REST y bases de datos relacionales, incorporando tecnologías como C# / .NET que ya se encuentran en su etapa de aprendizaje actual.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Puente Alto): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Java, RPA, Microsoft SQL Server, Entity Framework, Angular"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-analitica-de-datos-en-santiago-las-condes-887F81CE0BB85F7561373E686DCF3405",
+        "titulo": "Desarrollador Analítica de Datos",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:27",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Analítica de Datos en Abenis, Santiago (Las Condes), que exige 3 años de experiencia y podría interesar al candidato para postular a oportunidades de desarrollo y analítica.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-senior-developer-en-santiago-las-condes-6B79B4F240F1F59E61373E686DCF3405",
+        "titulo": "Senior Developer",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-salesforce-developer-en-santiago-las-condes-6E2246D6BC69E01061373E686DCF3405",
+        "titulo": "Salesforce Developer",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Salesforce, Apex)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-con-python-en-santiago-las-condes-2012FF9052D1781961373E686DCF3405",
+        "titulo": "Desarrollador con Python",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:34",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Oferta general para desarrolladores en Abenis ubicada en Las Condes, Santiago, que le podría interesar al candidato para postular enviando su CV y pretensiones de renta.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-con-net-en-santiago-las-condes-6610D1367A55450061373E686DCF3405",
+        "titulo": "Desarrollador con .Net",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:39",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Busca un Desarrollador con .Net en Santiago y le podría interesar al candidato porque se encuentra aprendiendo actualmente .NET.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: .NET"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-frontendbackendfullstack-en-santiago-las-condes-2339D82A7132DB9D61373E686DCF3405",
+        "titulo": "Desarrollador Frontend/Backend/Fullstack",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:49",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo general de desarrollo en Abenis que permite postulación abierta enviando CV y pretensiones, ideal para un Ingeniero Civil Informático.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago - Las condes): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-con-java-en-santiago-las-condes-588F8245043C0F6461373E686DCF3405",
+        "titulo": "Desarrollador con Java",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:53:59",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta para Desarrollador con Java en Abenis (Santiago - Las Condes) con 3 años de experiencia requeridos, modalidad mixta presencial y remota.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Java"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-salesforce-senior-remoto-en-santiago-las-condes-23E153DC0A416C5361373E686DCF3405",
+        "titulo": "Desarrollador Salesforce Senior Remoto",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 11:54:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-arquitecto-de-ciberseguridad-en-santiago-providencia-E4F15A213B62EE6961373E686DCF3405",
+        "titulo": "Arquitecto de Ciberseguridad",
+        "empresa": "AFP HABITAT",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 11:54:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-en-informatica-civil-informatica-3919242",
+        "titulo": "Ingeniero en Informática / Civil Informática",
+        "empresa": "Importante empresa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Valparaíso",
+        "fecha": "2026-12-08 11:54:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Valparaíso)"
     }
 ]
