@@ -41085,5 +41085,1022 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-backend-sr-at-tsoft-4496460630",
+        "titulo": "Desarrollador Backend SR",
+        "empresa": "Tsoft",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-08 00:32:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'SR'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-nodejs-semi-senior-at-conkord-4499481082",
+        "titulo": "Desarrollador NodeJS Semi Senior",
+        "empresa": "CONKORD",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-08 00:32:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi Senior'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/software-developer-java-remote-val-esway-consulting-llc-remote",
+        "titulo": "Software Developer (Java) |",
+        "empresa": "Val Esway Consulting, LLC",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-12-08 00:32:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/software-engineer-mlstacksolutions-remote",
+        "titulo": "Software Engineer",
+        "empresa": "MLStackSolutions",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-12-08 00:32:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-php-con-experiencia-en-salud-presencial-en-santiago-independencia-8645479AE344D3B261373E686DCF3405",
+        "titulo": "Desarrollador php/ con experiencia en salud",
+        "empresa": "TicMoAI",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Independencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:19",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Independencia, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-full-stack-react-native-nextjs-nestjs-hibrido-o-remoto-latam-inicio-enero-2027-en-santiago-providencia-3F5AB13277F53ECB61373E686DCF3405",
+        "titulo": "Desarrollador/a Full Stack (React Native, Next.js, NestJS)",
+        "empresa": "Snout",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:21",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Búsqueda de un Desarrollador Full Stack para Snout con React Native, Next.js y NestJS, interesante para el candidato por su experiencia en backend, APIs y desarrollo de productos propios con producción real.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: React Native, Next.js, NestJS, Expo, Claude Code"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-informatico-analista-programador-soporte-especializado-newgen-en-santiago-centro-838F125FD80ECBDA61373E686DCF3405",
+        "titulo": "Ingeniero Informático / Analista Programador – Soporte Especializado Newgen",
+        "empresa": "Valor Unico",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:25",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-salesforce-con-apex-lwc-soql-sosl-en-santiago-las-condes-56E5DFA84385723861373E686DCF3405",
+        "titulo": "Desarrollador Salesforce con Apex, Lwc, Soql, Sosl",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Salesforce Apex, Lightning Web Components (LWC), SOQL, SOSL, Financial Services Cloud)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-full-stack-importante-banco-en-santiago-vitacura-5E674679AF23403F61373E686DCF3405",
+        "titulo": "Desarrollador Full Stack",
+        "empresa": "Progesys",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 4+ años de experiencia"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-salesforce-en-santiago-las-condes-5AB7B29FD95EF90961373E686DCF3405",
+        "titulo": "Desarrollador Salesforce",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Salesforce Apex, LWC, SOQL, Salesforce Financial Services Cloud, Salesforce Platform Developer I)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-en-santiago-las-condes-80B783513D2C056A61373E686DCF3405",
+        "titulo": "Programador",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:40",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo general de programador en Abenis que podría interesar al candidato para postular enviando su CV y pretensiones de renta.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-fullstack-en-santiago-las-condes-CBC11BDA125368E061373E686DCF3405",
+        "titulo": "Desarrollador Fullstack",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:45",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta de Desarrollador Fullstack en Las Condes, Santiago, que le podría interesar al candidato para postular a nuevas oportunidades laborales en modalidad mixta.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago - Las Condes): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-react-en-santiago-las-condes-EEC592634E71E06F61373E686DCF3405",
+        "titulo": "Desarrollador React",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:49",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador React en Santiago/Las Condes que le podría interesar al candidato ya que incluye React en su stack técnico.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-en-santiago-las-condes-98EF5F3B05044ED061373E686DCF3405",
+        "titulo": "Desarrollador Backend",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:53",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Backend en Abenis (Santiago - Las Condes) que podría interesar al candidato por su experiencia en desarrollo backend y APIs REST.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-kubernetes-en-santiago-las-condes-04DB6C33657D024361373E686DCF3405",
+        "titulo": "Desarrollador Kubernetes",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:32:58",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Kubernetes en Abenis, modalidad presencial y remota en Santiago, que podría interesar al candidato por su experiencia en infraestructura y despliegues backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Kubernetes"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-frontend-en-santiago-las-condes-B0157780F719119A61373E686DCF3405",
+        "titulo": "Desarrollador Frontend",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:04",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Frontend en Santiago (Las Condes) que podría interesar al candidato para postular a nuevas oportunidades en desarrollo de software.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-programador-en-santiago-las-condes-8F949985D5378E5661373E686DCF3405",
+        "titulo": "Técnico programador",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:08",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo general de programador/desarrollador en Abenis que podria interesar al candidato por apuntar a perfiles TI.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-programador-en-santiago-las-condes-8653D69D4D8109F661373E686DCF3405",
+        "titulo": "Analista programador",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:14",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de analista programador en Abenis que le podría interesar al candidato por su perfil en desarrollo de software y backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-cloud-aws-gcp-en-santiago-las-condes-6BD4B0A7584A48B361373E686DCF3405",
+        "titulo": "Desarrollador Cloud Aws, Gcp",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:19",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Cloud AWS/GCP en Santiago que podría interesar al candidato por su experiencia en despliegues y backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: AWS, GCP"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-java-en-santiago-las-condes-3FC7D2FDF9DF2CD661373E686DCF3405",
+        "titulo": "Programador java",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:24",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Programador Java en Abenis que le podría interesar al candidato ya que cuenta con Java en su stack y experiencia en desarrollo backend, a pesar de que la oferta solicita 3 años de experiencia y modalidad presencial/remoto en Santiago.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Java"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-salesforces-en-santiago-las-condes-4466521A9193E6B461373E686DCF3405",
+        "titulo": "Desarrollador Salesforces",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Salesforce, Apex)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-semi-senior-en-santiago-las-condes-A4E31F5EB61510CE61373E686DCF3405",
+        "titulo": "Programador Semi Senior",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-10-en-santiago-las-condes-2373380CFBC47D8161373E686DCF3405",
+        "titulo": "Desarrollador .net 10",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:37",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador .NET 10 en Abenis (Santiago - Las Condes), modalidad mixta presencial y remoto, con 3 años de experiencia requeridos, compatible dado que el candidato se encuentra aprendiendo .NET.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: .NET"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-de-software-en-santiago-las-condes-FC59F61D2841E93861373E686DCF3405",
+        "titulo": "Desarrollador de Software",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:41",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta para Desarrollador de Software en modalidad mixta en Las Condes, una oportunidad general en base de datos de Abenis que podría interesar para postular con expectativas de renta.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-con-django-en-santiago-las-condes-44317161079AF3AC61373E686DCF3405",
+        "titulo": "Programador con Django",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Django)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-mobile-en-santiago-las-condes-71A541AAF58ED04961373E686DCF3405",
+        "titulo": "Desarrollador Mobile",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (stack principal)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-bpm-en-santiago-las-condes-6778010C4154EE3661373E686DCF3405",
+        "titulo": "Desarrollador Bpm",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:33:58",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta para Desarrollador BPM en Abenis (Santiago - Las Condes) que podría interesar al candidato por su perfil en desarrollo de software y backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago - Las Condes): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-programador-computacional-en-santiago-las-condes-158B5EF6F99ECB7261373E686DCF3405",
+        "titulo": "Analista Programador Computacional",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:03",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta para Analista Programador Computacional en Abenis (Santiago - Las Condes) con modalidad presencial y remoto, ideal para el candidato al ser un puesto de desarrollo de software.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago - Las Condes): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ti-developer-en-santiago-las-condes-3B95F0577200267161373E686DCF3405",
+        "titulo": "TI Developer",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:07",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta de TI Developer en Abenis (Santiago - Las Condes) para perfil con experiencia, ideal para el candidato por ser un rol de desarrollo general.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Oficina en Santiago (Santiago) y no indica modalidad: confirmar si es remoto o hibrido"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-python-en-santiago-las-condes-0EAFBAA81CF889FF61373E686DCF3405",
+        "titulo": "Desarrollador Python",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:13",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Python en Abenis (Santiago - Las Condes) que podría interesar al candidato por su perfil en ingeniería de software y backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-senior-en-santiago-las-condes-6E58A7AF5F07309E61373E686DCF3405",
+        "titulo": "Programador Senior",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-ti-en-santiago-las-condes-FBD0A12F5D0DBC0561373E686DCF3405",
+        "titulo": "Desarrollador TI",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:18",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador TI en Abenis (Santiago) que podría interesar al candidato para postular a futuras oportunidades de desarrollo.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-salesforce-apex-en-santiago-las-condes-C3A8D0914C33C95A61373E686DCF3405",
+        "titulo": "Desarrollador Salesforce Apex",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Salesforce Apex)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-java-en-santiago-las-condes-C9F98903C548EB3161373E686DCF3405",
+        "titulo": "Desarrollador java",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:26",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Java en Abenis (Santiago - Las Condes); al candidato le podría interesar por su perfil en desarrollo backend y su experiencia con Java en su stack técnico.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Java"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-senior-java-en-santiago-las-condes-6F6F743C6FE18F8661373E686DCF3405",
+        "titulo": "Desarrollador Senior Java",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:30",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-java-gcp-en-santiago-las-condes-3AA32719A917631A61373E686DCF3405",
+        "titulo": "Desarrollador Java GCP",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:32",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta de Desarrollador Java GCP en Santiago; al candidato le podría interesar para postular a una posición en el área de desarrollo.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Java, Google Cloud Platform"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-python-django-en-santiago-las-condes-F44A87ACC62FF56C61373E686DCF3405",
+        "titulo": "Desarrollador Python, Django",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:36",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Python, Django en Abenis; le podría interesar al candidato por su perfil de desarrollo backend y su experiencia en ingeniería de software.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Python, Django"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programadora-revisor-de-programas-de-obra-por-visitas-linares-en-linares-8C0578359703DDF761373E686DCF3405",
+        "titulo": "Programador(a) / Revisor de Programas de Obra (Por Visitas) / Linares",
+        "empresa": "DFV INGENIERIA Y GESTIÓN",
+        "fuente": "Computrabajo",
+        "ubicacion": "Linares, Maule",
+        "fecha": "2026-12-08 00:34:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-software-en-santiago-las-condes-53708D29B6B5B27161373E686DCF3405",
+        "titulo": "Ingeniero de Software",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:45",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Ingeniero de Software en Abenis (Santiago - Las Condes) que podría interesar al candidato por su perfil de desarrollo de software y sistemas.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-planificacion-mina-en-copiapo-FC435219D16A562061373E686DCF3405",
+        "titulo": "Ingeniero Planificación Mina",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Copiapó, Atacama",
+        "fecha": "2026-12-08 00:34:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-mantenimiento-electrico-en-castro-5AFEB66052F6160C61373E686DCF3405",
+        "titulo": "Técnico de mantenimiento Eléctrico",
+        "empresa": "Servicios Multitecnicos Sinergia Limitada",
+        "fuente": "Computrabajo",
+        "ubicacion": "Castro, Los Lagos",
+        "fecha": "2026-12-08 00:34:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-procesos-ti-pudahuel-en-santiago-pudahuel-426920F466CCED2361373E686DCF3405",
+        "titulo": "Ingeniero de procesos TI",
+        "empresa": "ATCOM",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Pudahuel, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-informatica-quilicura-en-santiago-quilicura-EF493C131A3FEE1B61373E686DCF3405",
+        "titulo": "Práctica Informática",
+        "empresa": "Bo Packaging S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-en-computacion-e-informatica-en-santiago-las-condes-C3CBD70C131FBC3461373E686DCF3405",
+        "titulo": "Ingeniero en Computación e Informática",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:55",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta general de Abenis para perfiles TI en Santiago (Las Condes), que podría interesar al candidato para postular a futuros puestos de desarrollo.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-datos-reclutamiento-y-seleccion-pudahuel-en-santiago-pudahuel-817790E1FD05F0D461373E686DCF3405",
+        "titulo": "Ingeniero de Datos / Reclutamiento y seleccion",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:58",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Pudahuel, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-soporte-sistemas-sos-pudahuel-en-santiago-providencia-592B6E059A506D9861373E686DCF3405",
+        "titulo": "Técnico Soporte Sistemas (SOS) / Pudahuel",
+        "empresa": "Team-Work",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-de-redes-e-infraestructura-santiago-centro-en-santiago-centro-44CCDC15AF5D09E761373E686DCF3405",
+        "titulo": "Ingeniero/a de Redes e Infraestructura",
+        "empresa": "INTELET GROUP LTDA.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-dba-senior-con-postgresql-sidra-oracle-en-santiago-las-condes-A22FAC603C73715061373E686DCF3405",
+        "titulo": "Dba Senior con PostgreSql, Sidra, Oracle",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenierao-de-proyecto-dcsscadaplc-cerrillos-en-santiago-cerrillos-3514CF869A287E1A61373E686DCF3405",
+        "titulo": "Ingeniera/o de Proyecto ( Dcs/Scada/Plc)",
+        "empresa": "Equans Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Cerrillos, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-gerente-de-proyecto-administradora-de-contrato-proyecto-minero-region-de-atacama-en-copiapo-7FDE06DE3CFEF87361373E686DCF3405",
+        "titulo": "Gerente de Proyecto / Administrador(a) de Contrato – Proyecto Minero – Región de Atacama",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Copiapó, Atacama",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-infraestructura-y-mantencion-colina-en-colina-1A66E2B7424BED8B61373E686DCF3405",
+        "titulo": "Supervisor de Infraestructura y Mantención",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Colina, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-disciplina-especialista-lider-proyecto-minero-region-de-atacama-en-copiapo-25E88EF9FF9B819D61373E686DCF3405",
+        "titulo": "Jefe(a) de Disciplina / Especialista Líder – Proyecto Minero – Región de Atacama",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Copiapó, Atacama",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-de-ods-y-control-de-proyectos-proyecto-minero-region-de-atacama-en-copiapo-6FC4453317224CE561373E686DCF3405",
+        "titulo": "Coordinador(a) de ODS y Control de Proyectos – Proyecto Minero – Región de Atacama",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Copiapó, Atacama",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-ingenieria-informaticacivil-industrial-lampa-en-lampa-025F90A77A3A976161373E686DCF3405",
+        "titulo": "Practicante Ingeniería Informática/Civil Industrial",
+        "empresa": "Talentfinder",
+        "fuente": "Computrabajo",
+        "ubicacion": "Lampa, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Practicante'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-comercial-junior-recien-egresados-o-poca-experiencia-produccion-quimicos-industriales-en-santiago-quilicura-1BDF7ADF98E6246861373E686DCF3405",
+        "titulo": "Ingeniero Comercial Junior (Recién egresados o poca experiencia)",
+        "empresa": "KPGroup",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-08 00:34:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-sistemas-en-santiago-las-condes-7DC981ED456BD1A161373E686DCF3405",
+        "titulo": "Ingeniero de Sistemas",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:00",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta para Ingeniero de Sistemas en Abenis (Santiago - Las Condes) que podría interesar al candidato para postular enviando su CV y pretensiones de renta.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-electronico-en-santiago-las-condes-78E40F37BFD0017761373E686DCF3405",
+        "titulo": "Ingeniero Electrónico",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:07",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-informaticoa-nivel-1-en-santiago-providencia-269AA6AAA9F22E0661373E686DCF3405",
+        "titulo": "Técnico/a Informático/a Nivel 1",
+        "empresa": "Grep",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:08",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-informaticos-area-de-desarrollado-en-santiago-las-condes-1EEEFCF6E17E1A1261373E686DCF3405",
+        "titulo": "Informáticos Área de Desarrollado",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:12",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de desarrollo de software en Abenis con modalidad flexible, ideal para el candidato por su perfil de Ingeniero Civil Informático con experiencia en backend y plataformas en producción.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-funcional-informatico-en-santiago-las-condes-A5D482339487E9E661373E686DCF3405",
+        "titulo": "Analista Funcional Informatico",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-seguridad-informatica-en-santiago-las-condes-D0C7D9EDF6AEDE8861373E686DCF3405",
+        "titulo": "Analista de Seguridad Informatica",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:22",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-informaticos-area-de-desarrollo-en-santiago-las-condes-A8D6330CBE7C38EE61373E686DCF3405",
+        "titulo": "Informáticos Área de Desarrollo",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:26",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de desarrollo TI en Abenis (Santiago - Las Condes) que le podria interesar al candidato por ser una oportunidad general para perfiles de software.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago - Las Condes): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-operaciones-de-transporte-yo-mineria-la-negra-y-calama-en-antofagasta-19A0A6EFB82EBE6961373E686DCF3405",
+        "titulo": "Supervisor de operaciones de transporte y/o minería La Negra y Calama",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-profesional-ingenierias-programa-semillero-2027-en-santiago-providencia-AACD995014966C1161373E686DCF3405",
+        "titulo": "Practica Profesional Ingenierías / Programa Semillero 2027",
+        "empresa": "Uno Salud Dental",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-centro-servicios-mineros-la-negra-antofagasta-en-antofagasta-75640A787531262861373E686DCF3405",
+        "titulo": "Administrativo/a Centro Servicios Mineros",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-registro-academico-reemplazo-pre-y-post-natal-en-santiago-providencia-7D448230BC64F77361373E686DCF3405",
+        "titulo": "Analista de Registro Académico / Reemplazo Pre y Post Natal",
+        "empresa": "Team-Work",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisora-de-proyectos-antofagasta-en-antofagasta-C3D3705AE1F4EB2B61373E686DCF3405",
+        "titulo": "Supervisor/a de Proyectos",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-explotacion-analitica-en-santiago-las-condes-AFB103AF8329989761373E686DCF3405",
+        "titulo": "Especialista Explotación Analítica",
+        "empresa": "Banco de Crédito e Inversiones",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-producto-digital-y-marketing-en-santiago-providencia-E4CCC17B26D9731E61373E686DCF3405",
+        "titulo": "Analista de Producto Digital y Marketing",
+        "empresa": "Talentfinder",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-seguridad-terreno-chillan-en-chillan-63870649E519C03161373E686DCF3405",
+        "titulo": "Supervisor Seguridad Terreno Chillan",
+        "empresa": "Alianza Seguridad",
+        "fuente": "Computrabajo",
+        "ubicacion": "Chillán, Bíobío",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-control-de-tiempos-gtr-call-center-santiago-centro-en-santiago-centro-10BDD34B5AA6FCA061373E686DCF3405",
+        "titulo": "Analista de Control de Tiempos GTR (Call Center)",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-08 00:35:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-fullstack-aws-nextjs-3945143",
+        "titulo": "Desarrollador/a Fullstack AWS  Next.js",
+        "empresa": "Ryc consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido con 3 dias presenciales en Santiago"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-desarrollador-a-senior-oracle-informix-2-vacantes-3944689",
+        "titulo": "Analista Desarrollador/a Senior (Oracle / Informix)",
+        "empresa": "Concordia ediciones",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:36",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-full-stack-con-experiencia-en-devops-nodejs-y-postgresql-3945323",
+        "titulo": "Desarrollador(a) Full-Stack con experiencia en DevOps",
+        "empresa": "Corp",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:38",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Buscan un desarrollador full-stack con experiencia en DevOps para puesta en producción de software contable, lo cual le podría interesar al candidato por su experiencia en backend y plataformas en producción.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Tecnologias que no estan en tu CV: PostgreSQL, Docker, Nginx, Linux"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-desarrollador-a-full-stack-jr-3945210",
+        "titulo": "Práctica Profesional Desarrollador/a Full Stack Jr.",
+        "empresa": "Localshop",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-primavera-3944957",
+        "titulo": "Programador Primavera",
+        "empresa": "Tpf ingenieria",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-data-bi-6-meses-3944899",
+        "titulo": "Práctica Data & BI - 6",
+        "empresa": "Empresa confidencial",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-a-revisor-de-programas-de-obra-por-visitas-linares-3944999",
+        "titulo": "Programador(a) / Revisor de Programas de",
+        "empresa": "Dfv ingeniería y gestión",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Linares",
+        "fecha": "2026-12-08 00:35:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-ti-region-metropolitana-3944802",
+        "titulo": "Practica Profesional TI, Región Metropolitana",
+        "empresa": "Autofin",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Practica'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/alumno-en-practica-de-ti-3944709",
+        "titulo": "ALUMNO EN PRACTICA DE TI",
+        "empresa": "Empresa confidencial",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Antofagasta",
+        "fecha": "2026-12-08 00:35:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'PRACTICA'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnico-de-electronica-y-telemetria-iot-3944985",
+        "titulo": "Técnico de electrónica y telemetría (IoT)",
+        "empresa": "Jet mobilidad urbana",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-08 00:35:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-reparto-3945369",
+        "titulo": "Encargado de reparto",
+        "empresa": "Menval",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "La serena",
+        "fecha": "2026-12-08 00:35:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
