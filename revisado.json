@@ -42375,5 +42375,96 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/dev-java-backend-at-vr-group-chile-4497499713",
+        "titulo": "DEV Java Backend",
+        "empresa": "VR Group Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-09 12:47:03",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Java Backend en modalidad remota que requiere 2 años de experiencia, interesante para el candidato por su experiencia previa en backend, Java y Spring Boot.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: SonarQube, Jira, AWS, Quarkus"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-platform-at-drimo-4497963349",
+        "titulo": "Software Engineer Platform",
+        "empresa": "Drimo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 12:47:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Las Condes, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-fullstack-semi-senior-at-acl-4496487035",
+        "titulo": "Desarrollador Fullstack Semi Senior",
+        "empresa": "ACL",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 12:47:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-career-at-equifax-4499065882",
+        "titulo": "Software Engineer - Career",
+        "empresa": "Equifax",
+        "fuente": "LinkedIn",
+        "ubicacion": "Providencia, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 12:47:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-software-engineer-remote-antofagasta-at-blacksmith-agency-4498980653",
+        "titulo": "AI Software Engineer (Remote, Antofagasta)",
+        "empresa": "Blacksmith Agency",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-09 12:47:25",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-backend-software-engineer-%E2%80%93-python-trabajo-remoto-at-bairesdev-4499053036",
+        "titulo": "Senior Backend Software Engineer – Python - Trabajo Remoto",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 12:47:25",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-banco-de-talentos--practicantes-en-volvo-chile-en-santiago-quilicura-4476CA19ADE0779161373E686DCF3405",
+        "titulo": "Banco de Talentos   Practicantes en Volvo Chile",
+        "empresa": "VOLVO CHILE SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-09 12:47:25",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-informatica-desarrollo-web-movil-y-bases-de-datos-3945540",
+        "titulo": "Técnico en Informática – Desarrollo Web,",
+        "empresa": "Empresa automatizacion",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Osorno",
+        "fecha": "2026-12-09 12:47:26",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 4+ años de experiencia"
     }
 ]
