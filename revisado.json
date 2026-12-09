@@ -42247,5 +42247,133 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Valparaíso)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/java-kotlin-developer-%E2%80%93-spring-framework-remote-work-ref%23298228-at-bairesdev-4500079652",
+        "titulo": "Java & Kotlin Developer – Spring Framework - Remote Work | REF#298228",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Valparaiso Region, Chile",
+        "fecha": "2026-12-09 00:06:08",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-java-developer-remote-work-ref%23312426-at-bairesdev-4500090360",
+        "titulo": "Full Stack Java Developer - Remote Work | REF#312426",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-09 00:06:14",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-node-at-conkord-4499401703",
+        "titulo": "Desarrollador Node",
+        "empresa": "CONKORD",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 00:06:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-mobile-software-engineer-android-at-grupo-falabella-4499405965",
+        "titulo": "Senior Mobile Software Engineer - Android",
+        "empresa": "Grupo Falabella",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 00:06:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-backend-python-java-cl-at-imagemaker-4499442780",
+        "titulo": "Desarrollador Backend (Python/Java) CL",
+        "empresa": "Imagemaker",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-09 00:06:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Java, Spring Boot, FastAPI, GCP, Terraform)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-de-datos-junior-atraccion-de-talento-en-santiago-pudahuel-09A30C14E259905461373E686DCF3405",
+        "titulo": "Ingeniero/a de Datos Junior – Atracción de Talento",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-09 00:06:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Pudahuel, R.Metropolitana)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-web-full-stack-nextjs-wordpress-por-proyecto-remoto-3945434",
+        "titulo": "Desarrollador/a Web Full Stack (Next.js /",
+        "empresa": "Ingeniería r&amp;g spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-09 00:06:40",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Web Full Stack remoto por proyecto, ideal para el candidato por su experiencia en desarrollo backend, React y plataformas web en producción.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: Next.js, WordPress, AWS"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-fullstack-apis-integraciones-whatsapp-crm-freelance-3945520",
+        "titulo": "Desarrollador Fullstack / APIs (Integraciones WhatsApp",
+        "empresa": "Sociable (agencia martech)",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-09 00:06:46",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo freelance de Desarrollador Fullstack/APIs para integraciones omnicanal, ideal para el candidato por su experiencia en Node.js, APIs REST y arquitecturas de backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Tecnologias que no estan en tu CV: Salesforce Marketing Cloud, WhatsApp Business API, OAuth 2.0, Google Analytics 4 (GA4), Google Tag Manager (GTM)"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/paisajista-con-cuadrilla-riego-y-areas-verdes-3945471",
+        "titulo": "Paisajista con Cuadrilla – Riego y",
+        "empresa": "Más rb ingeniería y..",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-09 00:06:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-inventario-jr-mineria-3945451",
+        "titulo": "Ingeniero/a Inventario Jr (Minería)",
+        "empresa": "Sourcing",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-09 00:06:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/gestor-digital-y-marketplaces-3945478",
+        "titulo": "Gestor digital y Marketplaces",
+        "empresa": "Neumaticos y servicios",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-09 00:06:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
