@@ -42466,5 +42466,409 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Pide 4+ años de experiencia"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-ai-engineer-at-haulmer-4498313395",
+        "titulo": "Senior AI Engineer",
+        "empresa": "Haulmer",
+        "fuente": "LinkedIn",
+        "ubicacion": "Curicó, Maule Region, Chile",
+        "fecha": "2026-12-10 04:09:58",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/mid-level-backend-engineer-ruby-on-rails-%2B-postgresql-remote-latin-america-at-fullstack-4500488972",
+        "titulo": "Mid-Level Backend Engineer - Ruby on Rails + PostgreSQL - Remote - Latin America",
+        "empresa": "FullStack",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-10 04:09:58",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Mid'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-a-bi-power-bi-agilesoft-spa-remote",
+        "titulo": "Desarrollador/a BI (Power BI)",
+        "empresa": "Agilesoft SpA",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto (solo residentes del país) - Remote",
+        "fecha": "2026-12-10 04:10:00",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Oferta para Desarrollador/a BI en Agilesoft SpA en modalidad remota, orientada al modelado, DAX, Power BI Service y SQL, la cual le podría interesar al candidato por su experiencia en backend, bases de datos y desarrollo de APIs/plataformas con Node.js.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Tecnologias que no estan en tu CV: Power BI, DAX, Power Query, Power BI Service, Jira"
+        ]
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-angular-nestjs-orbita-remote",
+        "titulo": "Desarrollador/a Full-Stack (Angular + NestJS)",
+        "empresa": "Órbita",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto (solo residentes del país) - Remote",
+        "fecha": "2026-12-10 04:10:05",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Full-Stack remoto (Angular + NestJS) para un POS en México; le podría interesar por su experiencia backend y desarrollo de plataformas propias, aunque requiere adaptarse a algunas tecnologías específicas del stack.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: Angular, NestJS, PostgreSQL, Redis, BullMQ"
+        ]
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-a-web-vr-group-santiago",
+        "titulo": "Desarrollador/a Web",
+        "empresa": "VR Group",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-10 04:10:09",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador/a Web en modalidad híbrida en Chile enfocado en Java, Spring Boot y metodologías ágiles, el cual podría interesarle al candidato por ser un rol de desarrollo de software con oportunidad de aprendizaje y crecimiento profesional.",
+        "avisos": [
+            "Hibrido sin ciudad indicada: confirmar ciudad y dias presenciales",
+            "Tecnologias que no estan en tu CV: Jira, SonarQube, Spring Boot, AWS, Quarkus"
+        ]
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/forward-deployed-engineer-fde-niuro-remote",
+        "titulo": "Forward Deployed Engineer (Fde)",
+        "empresa": "Niuro",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto (solo residentes del país) - Remote",
+        "fecha": "2026-12-10 04:10:12",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-developer-ia-en-santiago-providencia-8884445CB1912F6361373E686DCF3405",
+        "titulo": "Ingeniero/a Developer IA",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:14",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "El cargo de Ingeniero/a Developer IA busca un profesional para diseñar soluciones de Inteligencia Artificial generativa y RAG, lo cual se alinea con la experiencia del candidato en integración de IA y desarrollo backend.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Amazon Bedrock, Knowledge Bases, AWS, CI/CD"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-web-consumo-masivo-en-lampa-E0729D9C6EB377B461373E686DCF3405",
+        "titulo": "Desarrollador Web",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Lampa, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:19",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Web para fábrica de software con IA, ideal para el candidato por su experiencia en backend, APIs, integraciones y desarrollo asistido por IA.",
+        "avisos": [
+            "Hibrido en Santiago (Lampa): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administracion-de-plataformas-netskope-sse-sase-en-santiago-providencia-5D729A6DC8AD6CD461373E686DCF3405",
+        "titulo": "Administración de Plataformas",
+        "empresa": "ISecurity",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:22",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-de-compras-huechuraba-en-santiago-huechuraba-5E7ABDB15D08087461373E686DCF3405",
+        "titulo": "Ingeniero/a de Compras Huechuraba",
+        "empresa": "ECRGROUP®️",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:22",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-soporte-e-implementacion-trakcare-presencial-en-santiago-providencia-2E7BD02C1215881161373E686DCF3405",
+        "titulo": "Profesional de Soporte e Implementación TrakCare",
+        "empresa": "TicMoAI",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:22",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-proyecto-para-temuco-con-movilidad-por-la-zona-en-temuco-A2CF9EFE5BE995DA61373E686DCF3405",
+        "titulo": "Supervisor de Proyecto para Temuco",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Temuco, Araucanía",
+        "fecha": "2026-12-10 04:10:22",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-project-manager-lider-de-desarrollo-en-santiago-centro-B5D909B250E279E861373E686DCF3405",
+        "titulo": "Project Manager / Líder de Desarrollo",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Manager'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-capacitacion-y-gestion-del-cambio-en-santiago-las-condes-35D673A74C08F61561373E686DCF3405",
+        "titulo": "Analista de Capacitación y Gestión del Cambio",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-operaciones-de-transporte-yo-acreditaciones-mineras-la-negra-y-calama-en-antofagasta-4E492B791CC2DC1E61373E686DCF3405",
+        "titulo": "Supervisor de operaciones de transporte y/o acreditaciones mineras La Negra y Calama",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-terreno-microinformatica-antofagasta-en-antofagasta-D870A46CB5AAC42761373E686DCF3405",
+        "titulo": "Técnico en Terreno – Microinformática",
+        "empresa": "Stefanini Chile S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Técnico en Terreno'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivosas-atencion-al-cliente-presencial-copiapo-con-experiencia-en-copiapo-00479A67E0364C9961373E686DCF3405",
+        "titulo": "Ejecutivos/as Atención al Cliente Presencial Copiapó",
+        "empresa": "NUEVA MASVIDA SA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Copiapó, Atacama",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-de-redes-de-agua-potable-en-talagante-24D37339BCA3521061373E686DCF3405",
+        "titulo": "Operador(a) de Redes de Agua Potable",
+        "empresa": "Eurofirms Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Talagante, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-atencion-al-clientemeson-en-santiago-huechuraba-F9BB4D63AFE521AB61373E686DCF3405",
+        "titulo": "Asistente de Atención al Cliente/Mesón",
+        "empresa": "MVS Group",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-facilitadora-de-power-bi-con-reuf-excluyente-en-santiago-providencia-04A05F5E7AEED30161373E686DCF3405",
+        "titulo": "Facilitador/a de Power BI con REUF (Excluyente)",
+        "empresa": "ACTIVOS CHILE",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:24",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-redes-subterranea-codelco-calama-en-santiago-centro-C2D26B8DBFECC7FB61373E686DCF3405",
+        "titulo": "Técnico redes subterránea",
+        "empresa": "SONDA S A",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-en-terreno-en-lampa-2B226295F9693B7861373E686DCF3405",
+        "titulo": "Técnico de Soporte en Terreno",
+        "empresa": "FGS BRANDS",
+        "fuente": "Computrabajo",
+        "ubicacion": "Lampa, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-edificio-multifamily-edificio-puesta-en-marcha-en-santiago-centro-41670832377804F861373E686DCF3405",
+        "titulo": "Jefe de edificio Multifamily (Edificio Puesta en Marcha)",
+        "empresa": "Assetplan",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-10 04:10:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-full-stack-senior-integraciones-y-cloud-aws-3929543",
+        "titulo": "Desarrollador/a Full Stack Senior – Integraciones",
+        "empresa": "Swift talent",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-golang-3946148",
+        "titulo": "Desarrollador Golang",
+        "empresa": "3it",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:29",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Golang, .NET, .NET Core)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-desarrollo-inmobiliario-3946253",
+        "titulo": "Analista Desarrollo Inmobiliario",
+        "empresa": "Smu s.a.",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-fullstack-senior-3944378",
+        "titulo": "Desarrollador(a) Fullstack Senior",
+        "empresa": "3it",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/lider-tecnico-full-stack-net-java-proyecto-2027-3945859",
+        "titulo": "Líder Técnico Full Stack – .NET",
+        "empresa": "Softgroup servicios computacionales limitada.",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/frontend-developer-react-3946172",
+        "titulo": "Frontend Developer React",
+        "empresa": "Youtouch soluciones tecnológicas",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Inglés avanzado'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/inspector-tecnico-de-comunicaciones-concepcion-temuco-3945939",
+        "titulo": "Inspector Técnico de Comunicaciones (Concepción/Temuco)",
+        "empresa": "Tpf ingenieria",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Concepción",
+        "fecha": "2026-12-10 04:10:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnologo-de-laboratorio-medico-3945689",
+        "titulo": "Tecnólogo de laboratorio médico",
+        "empresa": "Laboratorio clinico",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Puerto montt",
+        "fecha": "2026-12-10 04:10:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativa-contable-3626278",
+        "titulo": "ASISTENTE ADMINISTRATIVA CONTABLE",
+        "empresa": "-",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/especialista-redes-3903810",
+        "titulo": "Especialista Redes",
+        "empresa": "Empresa confidencial",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-de-procesos-y-funcional-jr-proyecto-2027-3945829",
+        "titulo": "Analista de Procesos y Funcional JR.",
+        "empresa": "Softgroup servicios computacionales limitada.",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-tecnico-en-electronica-telecomunicaciones-soporte-3945140",
+        "titulo": "Práctica Profesional Técnico en Electrónica /",
+        "empresa": "Bagscom chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-10 04:10:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
