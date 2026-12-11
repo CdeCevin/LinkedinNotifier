@@ -43626,5 +43626,30 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
+        "titulo": "Desarrollador/a de Software",
+        "empresa": "LeytonMedia",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-11 10:55:05",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador/a de Software en LeytonMedia bajo modalidad híbrida en Chile, interesante para el candidato por su experiencia en desarrollo backend y APIs REST.",
+        "avisos": [
+            "Hibrido sin ciudad indicada: confirmar ciudad y dias presenciales"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-php-laravel-senior-3947181",
+        "titulo": "Desarrollador PHP/Laravel Senior",
+        "empresa": "3it",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-11 10:55:10",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
     }
 ]
