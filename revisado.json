@@ -44442,5 +44442,27 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Advanced English'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-transactions-at-fintual-4501564261",
+        "titulo": "Software Engineer (transactions)",
+        "empresa": "Fintual",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-13 09:07:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-full-stack-at-urbanland-s-a-4498301688",
+        "titulo": "Desarrollador Full Stack",
+        "empresa": "UrbanLand S.A",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-13 09:07:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Inglés avanzado'"
     }
 ]
