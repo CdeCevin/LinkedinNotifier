@@ -44464,5 +44464,93 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Inglés avanzado'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-full-stack-java-angular-at-cmg3-4500593153",
+        "titulo": "Desarrollador Full Stack Java / Angular",
+        "empresa": "CMG3",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-14 00:53:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Java, Angular, Spring Boot, Kafka, Docker)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-t%C3%A9cnico-comercial-junior-software-y-soluciones-tecnol%C3%B3gicas-at-innovacode-cl-4499924297",
+        "titulo": "Analista Técnico-Comercial Junior | Software y Soluciones Tecnológicas",
+        "empresa": "Innovacode.cl",
+        "fuente": "LinkedIn",
+        "ubicacion": "O'Higgins Region, Chile",
+        "fecha": "2026-12-14 00:54:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-digitador-sap-liquido-820000-en-san-carlos-223BF2EDA83E3A0761373E686DCF3405",
+        "titulo": "Digitador SAP, Liquido $820.000",
+        "empresa": "Grupo Norte Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "San Carlos, Bíobío",
+        "fecha": "2026-12-14 00:54:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (San Carlos, Bíobío)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-servicio-en-santiago-macul-6CB25B7FBA42350161373E686DCF3405",
+        "titulo": "Técnico de servicio",
+        "empresa": "Wall partners Spa",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Macul, R.Metropolitana",
+        "fecha": "2026-12-14 00:54:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-tecnico-de-soporte-en--D202074FDF7E62CE61373E686DCF3405",
+        "titulo": "Especialista Técnico de Soporte",
+        "empresa": "Avos Tech",
+        "fuente": "Computrabajo",
+        "ubicacion": "San Pedro de la Paz, Atacama",
+        "fecha": "2026-12-14 00:54:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-project-manager-sap-hcm-success-factors-ingles-avanzado-en-santiago-huechuraba-537F2D00DDA6C78F61373E686DCF3405",
+        "titulo": "Project Manager SAP HCM / Success Factors",
+        "empresa": "Michael Page",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-14 00:54:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Manager'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-informatico-en-actualizacion-de-aplicaciones-y-base-de-datos-3948122",
+        "titulo": "Ingeniero Informático en actualización de Aplicaciones",
+        "empresa": "People &amp; company",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-14 00:54:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/buscamos-talento-informatico-3948173",
+        "titulo": "BUSCAMOS TALENTO INFORMATICO",
+        "empresa": "Truequebank de mi gran..",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Osorno",
+        "fecha": "2026-12-14 00:54:06",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Osorno)"
     }
 ]
