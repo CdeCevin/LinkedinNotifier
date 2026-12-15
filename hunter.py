@@ -75,6 +75,28 @@ PALABRAS_DESCARTE_DESCRIPCION = [
 PATRON_TITULO = compilar_patron(PALABRAS_DESCARTE_TITULO)
 PATRON_DESCRIPCION = compilar_patron(PALABRAS_DESCARTE_DESCRIPCION)
 
+# Si el idioma es solo deseable, o es otro ("bilingüe español-chino (deseable)"), no se descarta: lo decide Gemini
+PATRON_OPCIONAL = re.compile(
+    r"deseable|no excluyente|no es excluyente|opcional|valorad|valorar|se valora|un plus|es plus|nice to have|"
+    r"preferred|not required|no requerid|no es necesario|no se requiere",
+    re.IGNORECASE,
+)
+PATRON_OTRO_IDIOMA = re.compile(r"chino|mandar[ií]n|portugu[eé]s|franc[eé]s|alem[aá]n|italiano|japon[eé]s|coreano", re.IGNORECASE)
+PATRON_INGLES = re.compile(r"ingl[eé]s|english", re.IGNORECASE)
+
+
+def descarte_por_ingles(descripcion):
+    """Devuelve la palabra que muestra que el inglés es obligatorio, o None."""
+    for frase in re.split(r"[\n;•]|\.\s", descripcion):
+        m = PATRON_DESCRIPCION.search(frase)
+        if not m or PATRON_OPCIONAL.search(frase):
+            continue
+        if PATRON_OTRO_IDIOMA.search(frase) and not PATRON_INGLES.search(frase):
+            continue
+        return m.group(0)
+    return None
+
+
 # Si la oferta está escrita en inglés, se asume que el trabajo es en inglés
 PALABRAS_INGLES = {"the", "and", "with", "you", "our", "will", "for", "are", "your", "experience", "team", "we"}
 PALABRAS_ESPANOL = {"el", "la", "los", "las", "y", "con", "para", "que", "de", "en", "experiencia", "equipo", "nuestro"}
@@ -434,9 +456,8 @@ if __name__ == "__main__":
             continue
 
         # Filtros por descripción
-        coincidencia = PATRON_DESCRIPCION.search(texto_descripcion)
-        if coincidencia:
-            palabra = coincidencia.group(0)
+        palabra = descarte_por_ingles(texto_descripcion)
+        if palabra:
             print(f"[-] Descartado (Codigo): {nombre} - palabra clave '{limpiar_texto(palabra)}'.")
             guardar_revisado(empleo, False, f"Descartado por palabra clave estatica: '{palabra}'")
             continue
