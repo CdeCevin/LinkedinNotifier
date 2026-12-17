@@ -46398,5 +46398,115 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-full-stack-senior-nestjs-%C2%B7-aws-%C2%B7-react-at-witi-4500171414",
+        "titulo": "Desarrollador/a Full-Stack Senior (NestJS · AWS · React)",
+        "empresa": "WiTI",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-17 01:48:24",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-backend-senior-net-%2B-aws-at-stefanini-group-4501832193",
+        "titulo": "Desarrollador Backend Senior .NET + AWS",
+        "empresa": "Stefanini Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 01:48:24",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladores-net-inteligencia-artificial-en-santiago-las-condes-79493225931E6EDD61373E686DCF3405",
+        "titulo": "Desarrolladores .NET / Inteligencia Artificial",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-17 01:48:26",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-para-ciberseguridad-las-condes-en-santiago-las-condes-002FA84E6FBA0E0161373E686DCF3405",
+        "titulo": "Ingeniero(a) para Ciberseguridad",
+        "empresa": "Grupo Gestión Mas",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-17 01:48:28",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-operacion-de-datos-informatica-finanzas-en-santiago-providencia-89B74F8540D7537C61373E686DCF3405",
+        "titulo": "Líder operación de datos",
+        "empresa": "Detacoop",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-17 01:48:28",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-recepcionista-bilingue-hoteles-5-estrella-en-santiago-las-condes-60F96F6D1FBA012961373E686DCF3405",
+        "titulo": "Recepcionista Bilingüe  hoteles 5 Estrella",
+        "empresa": "Grupo Maipú",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-17 01:48:28",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-ventas-con-experiencia-en-crm-800000-liquidos-recoleta-en-santiago-recoleta-6B4A18EE238CF29261373E686DCF3405",
+        "titulo": "Asistente de Ventas con experiencia en CRM 800.000 Líquidos Recoleta",
+        "empresa": "Pick Up Consultores SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Recoleta, R.Metropolitana",
+        "fecha": "2026-12-17 01:48:28",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-comercial-con-experiencia-en-crm-800000-liquidos-recoleta-en-santiago-recoleta-869AD3D8C7167BD761373E686DCF3405",
+        "titulo": "Asistente  Comercial  con experiencia en CRM 800.000 Líquidos Recoleta",
+        "empresa": "Pick Up Consultores SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Recoleta, R.Metropolitana",
+        "fecha": "2026-12-17 01:48:28",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/help-desk-aws-turnos-noche-3847915",
+        "titulo": "Help desk-AWS Turnos NOCHE",
+        "empresa": "Morris y opazo spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-17 01:48:29",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-de-software-full-stack-net-react-aws-ingles-avanzado-3950771",
+        "titulo": "Ingeniero de Software Full Stack (.NET",
+        "empresa": "Confidencial",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-17 01:48:29",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Ingles Avanzado'"
     }
 ]
