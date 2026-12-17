@@ -46508,5 +46508,255 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Ingles Avanzado'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-programador-at-hdi-seguros-chile-4503240482",
+        "titulo": "Analista Programador",
+        "empresa": "HDI Seguros Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:28",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Analista Programador entry-level en Las Condes enfocado en .NET y IA, atractivo para el candidato por su experiencia en desarrollo backend, APIs e integración de inteligencia artificial.",
+        "avisos": [
+            "Hibrido en Santiago (Las Condes): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: .NET, ORACLE, Azure, Power Platform"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-full-stack-react-typescript-%2B-java-at-jobgether-4501472864",
+        "titulo": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "empresa": "Jobgether",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-17 09:47:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-de-datos-at-banco-bice-4440815649",
+        "titulo": "Ingeniero de datos",
+        "empresa": "Banco BICE",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-developer-aws-python-at-42labs-4501495796",
+        "titulo": "Senior Developer AWS & Python",
+        "empresa": "42Labs",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/lead-java-software-engineer-security-engineering-at-epam-systems-4502158549",
+        "titulo": "Lead Java Software Engineer (Security Engineering)",
+        "empresa": "EPAM Systems",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-17 09:47:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ios-mobile-developer-senior-level-at-globant-4501809097",
+        "titulo": "IOS Mobile Developer Senior-Level",
+        "empresa": "Globant",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:44",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/shopify-technical-lead-senior-shopify-developer-at-it-hunter-4501822943",
+        "titulo": "Shopify Technical Lead / Senior Shopify Developer",
+        "empresa": "IT Hunter",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:44",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-a-de-software-senior-python-%2B-cloud-%E2%80%93-paine-at-metalkit-4502739765",
+        "titulo": "Ingeniero/a de Software Senior (Python + Cloud) – Paine",
+        "empresa": "Metalkit",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:44",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-microsoft-at-td-synnex-multi-country-area-espa%C3%B1ol-4501131114",
+        "titulo": "AI Engineer (Microsoft)",
+        "empresa": "TD SYNNEX Multi-Country Area (Español)",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:44",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/artificial-intelligence-engineer-at-agileengine-4502127723",
+        "titulo": "Artificial Intelligence Engineer",
+        "empresa": "AgileEngine",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-17 09:47:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Upper-intermediate'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-a-senior-de-implementaci%C3%B3n-de-chatbots-e-ia-generativa-at-amaris-consulting-part-of-mantu-4500754104",
+        "titulo": "Ingeniero/a Senior de Implementación de Chatbots e IA Generativa",
+        "empresa": "Amaris Consulting  | Part of Mantu",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:47:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/automation-engineer-at-iconstruye-4502159404",
+        "titulo": "Automation Engineer",
+        "empresa": "ICONSTRUYE",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:26",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Automation Engineer enfocado en flujos de automatización e integración, atractivo por su componente de desarrollo backend y APIs, aunque requiere tecnologías adicionales como n8n y .NET/Angular.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: n8n, Zendesk, Linear, HubSpot, Azure DevOps"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-ia-engineer-at-sii-group-chile-4502751758",
+        "titulo": "Senior IA Engineer",
+        "empresa": "SII Group Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/tech-lead-payroll-engine-platform-gmt-2-to-gmt-6-at-deel-4501191811",
+        "titulo": "Tech Lead, Payroll Engine Platform (GMT-2 to GMT-6)",
+        "empresa": "Deel",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-de-arquitectura-e-ia-lead-ai-engineer-at-anida-latam-4502171303",
+        "titulo": "Líder de Arquitectura e IA (Lead AI Engineer)",
+        "empresa": "Anida Latam",
+        "fuente": "LinkedIn",
+        "ubicacion": "Providencia, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/experto-agentes-ia-at-entel-4498780682",
+        "titulo": "Experto Agentes IA",
+        "empresa": "Entel",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Experto'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-senior-at-practia-global-4502123885",
+        "titulo": "AI Engineer Senior",
+        "empresa": "Practia Global",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-de-desarrollo-ti-at-afc-chile-4502146005",
+        "titulo": "Líder Técnico de Desarrollo TI",
+        "empresa": "AFC Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/expert-senior-manager-ai-engineer-at-bain-company-4422407325",
+        "titulo": "Expert Senior Manager, AI Engineer",
+        "empresa": "Bain & Company",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Expert'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/lider-de-desarrollo-digital-at-copec-s-a-4500332685",
+        "titulo": "Lider de Desarrollo Digital",
+        "empresa": "COPEC S.A.",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:33",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lider'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/devops-engineer-latin-america-remote-at-bluelight-4501798628",
+        "titulo": "DevOps Engineer - Latin America, Remote",
+        "empresa": "Bluelight",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:38",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/marketing-cloud-dev-next-and-data360-at-globant-4502145849",
+        "titulo": "Marketing Cloud Dev (Next and Data360)",
+        "empresa": "Globant",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-17 09:48:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Advanced English'"
     }
 ]
