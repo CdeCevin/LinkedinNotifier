@@ -47081,5 +47081,126 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-backend-3it-santiago-0472",
+        "titulo": "Desarrollador Back-end",
+        "empresa": "3IT",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-17 21:14:57",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Java 1.7, Spring MVC, Oracle WebLogic, SOAP, Maven)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tech-lead--desarrollo-de-software-ia-agentica-remoto-en-santiago-centro-86FADD224E4D064861373E686DCF3405",
+        "titulo": "Tech Lead  – Desarrollo de Software + IA Agéntica",
+        "empresa": "BCTecnología",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-17 21:15:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-de-control-de-gestion-de-personas-en-antofagasta-F97F482D4203948061373E686DCF3405",
+        "titulo": "Ingeniero/a de Control de Gestión de Personas",
+        "empresa": "United Sistema de Tuberías Ltda.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-17 21:15:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programadorplanificador-de-mantencion-de-flota-antofagasta-en-antofagasta-78060A7FD4F3F6FA61373E686DCF3405",
+        "titulo": "Programador/Planificador de Mantención de Flota",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-17 21:15:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Antofagasta, Antofagasta)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-planificacion-mina-corto-plazo-7x7-antofagasta-en-antofagasta-FB2ABB2DFA68DDD961373E686DCF3405",
+        "titulo": "Ingeniero/a Planificación Mina Corto Plazo",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-17 21:15:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-de-atencion-al-cliente-en-concepcion-6250FADCB58B4A8461373E686DCF3405",
+        "titulo": "Técnico/a de Atención al Cliente",
+        "empresa": "COMERCIAL DOCTOR NOTEBOOK SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Concepción, Bíobío",
+        "fecha": "2026-12-17 21:15:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-electrico-instrumentista-puerto-patillo-iquique-en-iquique-D64C7DA0B81017AC61373E686DCF3405",
+        "titulo": "Técnico Eléctrico Instrumentista Puerto Patillo Iquique",
+        "empresa": "People GO",
+        "fuente": "Computrabajo",
+        "ubicacion": "Iquique, Tarapacá",
+        "fecha": "2026-12-17 21:15:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-analyst-en-santiago-renca-E08108A47A39BF2561373E686DCF3405",
+        "titulo": "Data Analyst",
+        "empresa": "Talentfinder",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Renca, R.Metropolitana",
+        "fecha": "2026-12-17 21:15:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Renca, R.Metropolitana)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-3951157",
+        "titulo": "Programador",
+        "empresa": "Conix ingenieria y construccion..",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Antofagasta",
+        "fecha": "2026-12-17 21:15:20",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Antofagasta)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-informatica-v-region-3951248",
+        "titulo": "Ingeniero Informática V región",
+        "empresa": "Importante empresa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Valparaíso",
+        "fecha": "2026-12-17 21:15:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Valparaíso)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnico-soporte-informatico-en-terreno-vi-region-rancagua-3645755",
+        "titulo": "Técnico Soporte Informático en Terreno –",
+        "empresa": "Slp soluciones informáticas spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Rancagua",
+        "fecha": "2026-12-17 21:16:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
     }
 ]
