@@ -47202,5 +47202,140 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-senior-node-js-at-bc-tecnolog%C3%ADa-4502481594",
+        "titulo": "Desarrollador Senior Node.js",
+        "empresa": "BC Tecnología",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 00:33:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-at-vacantes-trabajo-y-empleo-4502905016",
+        "titulo": "Software Engineer",
+        "empresa": "Vacantes: Trabajo y Empleo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-18 00:33:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Exige ingles hablado o de uso diario"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/tech-lead-full-stack-%2Bia-ag%C3%A9ntica-at-bc-tecnolog%C3%ADa-4502478639",
+        "titulo": "Tech Lead (Full-Stack)+IA Agéntica",
+        "empresa": "BC Tecnología",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/data-scientist-senior-en-machine-learning-aplicado-a-miner%C3%ADa-i%2Bd%2Bi-at-simplex-ingenier%C3%ADa-s-a-4502030560",
+        "titulo": "Data Scientist Senior en Machine Learning Aplicado a Minería (I+D+i)",
+        "empresa": "Simplex Ingeniería S.A",
+        "fuente": "LinkedIn",
+        "ubicacion": "Rancagua, O'Higgins Region, Chile",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-soporte-n2-bc-tecnologia-remote",
+        "titulo": "Desarrollador Full-Stack · Soporte N2",
+        "empresa": "BC Tecnología",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-react-python-django-magnet-santiago",
+        "titulo": "Desarrollador Full-Stack (React, Python, Django)",
+        "empresa": "Magnet",
+        "fuente": "Get on Board",
+        "ubicacion": "Presencial - Chile",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Presencial - Chile)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-business-developer-sector-energetico-en-santiago-las-condes-D90AE79B15202E9E61373E686DCF3405",
+        "titulo": "Business Developer – Sector Energético",
+        "empresa": "Global Talent",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Las condes, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-planta-de-generacion-electrica-en-taltal-38FF78819FFDBC0761373E686DCF3405",
+        "titulo": "Operador/a Planta de Generación Eléctrica",
+        "empresa": "PROMET SERVICIOS SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Taltal, Antofagasta",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-scada-zenon-zenon-de-copadata-en-santiago-providencia-C2590AF653864D8661373E686DCF3405",
+        "titulo": "Especialista Scada Zenon",
+        "empresa": "Tunning Ingeniería Limitada",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-en-informatica-3951359",
+        "titulo": "INGENIERO EN INFORMATICA",
+        "empresa": "Carpo y lagos spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Concepción",
+        "fecha": "2026-12-18 00:34:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Concepción)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/consultor-sap-mm-sap-retail-3951508",
+        "titulo": "Consultor SAP MM - SAP RETAIL",
+        "empresa": "Muck consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-18 00:34:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-plazo-fijo-3951431",
+        "titulo": "Analista QA (plazo fijo)",
+        "empresa": "Autofact chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-18 00:34:14",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Oferta para Analista QA en modalidad 100% remoto, enfocada en pruebas funcionales y automatizadas, ideal para un Ingeniero Civil Informático con experiencia en testing como el candidato.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: Jira, Postman, Cypress, Selenium"
+        ]
     }
 ]
