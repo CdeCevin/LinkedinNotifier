@@ -47337,5 +47337,16 @@
         "avisos": [
             "Tecnologias que no estan en tu CV: Jira, Postman, Cypress, Selenium"
         ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-y-soporte-ti-junior-3951527",
+        "titulo": "Desarrollador/a y Soporte TI Junior",
+        "empresa": "Mqo consulting spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-18 06:33:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
     }
 ]
