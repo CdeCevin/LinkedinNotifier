@@ -47348,5 +47348,170 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-backend-developer-net-c%23-at-larrainvial-4482716233",
+        "titulo": "Senior Backend Developer (.NET/C#)",
+        "empresa": "LarrainVial",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 13:51:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-full-stack-react-python-django-at-magnet-spa-4502472999",
+        "titulo": "Desarrollador Full-Stack (React, Python, Django)",
+        "empresa": "Magnet SPA",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 13:51:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-backend-python-fastapi-contrato-indefinido-at-tata-consultancy-services-4503763298",
+        "titulo": "Desarrollador(a) Backend | Python & FastAPI (contrato indefinido)",
+        "empresa": "Tata Consultancy Services",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 13:51:57",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (FastAPI, AWS, LLM, Model Context Protocol (MCP), CI/CD)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-mobile-engineer-native-ios-android-remote-latin-america-at-fullstack-4501565063",
+        "titulo": "Senior Mobile Engineer - Native iOS & Android - Remote - Latin America",
+        "empresa": "FullStack",
+        "fuente": "LinkedIn",
+        "ubicacion": "Concepcion, Biobío Region, Chile",
+        "fecha": "2026-12-18 13:51:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/lead-engineer-ledger-and-core-platform-at-payku-4503981692",
+        "titulo": "Lead Engineer, Ledger and Core Platform",
+        "empresa": "Payku",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-18 13:51:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-at-acl-4502028138",
+        "titulo": "AI Engineer",
+        "empresa": "ACL",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 13:52:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Microsoft Copilot Studio, Databricks, Unity Catalog, Genie, Power Automate)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-sap-abap-at-jobi-company-4503497615",
+        "titulo": "Líder Técnico SAP ABAP",
+        "empresa": "JOBI COMPANY",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 13:52:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-de-aplicaciones-y-procesos-las-condes-at-almar-water-servicios-latam-4503762703",
+        "titulo": "Ingeniero de aplicaciones y procesos - Las Condes",
+        "empresa": "Almar Water Servicios Latam",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-18 13:52:03",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-area-ti-informatica-en-santiago-pudahuel-31618109F515CE4661373E686DCF3405",
+        "titulo": "Práctica Área TI / Informática",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-18 13:52:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tornero-vertical-cnc-14000000-la-negra-antofagasta-en-antofagasta-8B517FBF9E09A9EA61373E686DCF3405",
+        "titulo": "Tornero Vertical CNC $1.400.0000 La Negra",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-18 13:52:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenierosas-de-desarrollo-digital-data-ia-semi-senior-en-santiago-quilicura-359D5219A14C6F4461373E686DCF3405",
+        "titulo": "Ingenieros/as de Desarrollo Digital",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-18 13:52:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido con 4 dias presenciales en Santiago"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-compras-est-pudahuel-santiago-en-santiago-pudahuel-F9D562109FCD513D61373E686DCF3405",
+        "titulo": "Ingeniero de Compras (EST)",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-18 13:52:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-secretarioa-en-santiago-las-condes-C1B82B5E21D089AE61373E686DCF3405",
+        "titulo": "secretario/a",
+        "empresa": "Veterinaria Pet Spot",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-18 13:52:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-cobranzas-pudahuel-en-santiago-pudahuel-1392891D7A96F90E61373E686DCF3405",
+        "titulo": "Analista De Cobranzas",
+        "empresa": "ATCOM",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-18 13:52:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/principal-engineer-cloud-datos-ia-3950918",
+        "titulo": "Principal Engineer (Cloud, Datos & IA)",
+        "empresa": "Confidencial",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-18 13:52:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Principal'"
     }
 ]
