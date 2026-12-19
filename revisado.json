@@ -48086,5 +48086,43 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Sr'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-front-end-at-dsac-chile-4502585860",
+        "titulo": "Desarrollador Front-End",
+        "empresa": "DSAC Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 17:38:57",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-a-front-end-seo-core-web-vitals-dsac-chile-santiago",
+        "titulo": "Desarrollador/a Front-end SEO (Core Web Vitals)",
+        "empresa": "DSAC Chile",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-19 17:38:58",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador/a Front-end SEO en Santiago enfocado en rendimiento y Core Web Vitals, compatible con el perfil de ingeniería del candidato pero con fuerte enfoque en front-end específico.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Next.js, Lighthouse, PageSpeed Insights, Chrome DevTools, Google Search Console"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-tecnico-de-mantenimiento-y-repuestos-trabajo-presencial-en-renca-en-santiago-renca-91085E789BEE41F761373E686DCF3405",
+        "titulo": "Analista Técnico de Mantenimiento y Repuestos",
+        "empresa": "Prosegur",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Renca, R.Metropolitana",
+        "fecha": "2026-12-19 17:39:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
