@@ -47916,5 +47916,120 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/fullstack-developer-at-banco-de-chile-4504160460",
+        "titulo": "Fullstack Developer",
+        "empresa": "Banco de Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 00:29:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Java, Oracle Weblogic, Spring, Microservicios, Angular)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ssr-sr-fullstack-developer-%2B-apigee-at-stefanini-latam-4502982724",
+        "titulo": "SSr/ Sr Fullstack Developer + Apigee",
+        "empresa": "Stefanini LATAM",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 00:29:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'SSr'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/software-developer-trainee-suncast-santiago",
+        "titulo": "Software Developer Trainee",
+        "empresa": "Suncast",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-19 00:29:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Inglés avanzado'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ing-comercial-recien-egresado-customer-success-jr-diurno-en-santiago-providencia-C6ADAC9FCB8A6D4361373E686DCF3405",
+        "titulo": "Ing Comercial recien egresado / Customer Success Jr",
+        "empresa": "Teamcore",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-19 00:29:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-business-intelligence-y-data-analytics-en-santiago-vitacura-9ADFC9393C1D150361373E686DCF3405",
+        "titulo": "Ingeniero/a Business Intelligence y Data Analytics",
+        "empresa": "Andacor",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-19 00:30:01",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Ingeniero/a Business Intelligence y Data Analytics en Vitacura (modalidad híbrida) que podría interesar al candidato por su formación como Ingeniero Civil Informático y su experiencia con Python, SQL y bases de datos.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Vitacura): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Tableau, Looker, BigQuery, dbt, Airflow"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-inteligencia-de-negocios-experto-en-sap-rubro-hormigon-o-industrial-en-santiago-las-condes-1B4E02F58CF4F9C561373E686DCF3405",
+        "titulo": "Jefe(a) de Inteligencia de Negocios (Experto en SAP) – Rubro Hormigón o Industrial",
+        "empresa": "Táctica Consultores",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-19 00:30:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Jefe'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-tecnologias-rubro-educacional-proyecto-providencia-en-santiago-providencia-7CA13E0A5505206061373E686DCF3405",
+        "titulo": "Especialista en Tecnologías (Rubro Educacional)",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-19 00:30:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-de-seguridad-soc-3952175",
+        "titulo": "Analista de Operaciones de Seguridad (SOC)",
+        "empresa": "Muck consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-19 00:30:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-de-threat-hunting-3952183",
+        "titulo": "Analista de Threat Hunting",
+        "empresa": "Muck consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-19 00:30:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-de-inteligencia-de-amenazas-cti-3952173",
+        "titulo": "Analista de Inteligencia de Amenazas (CTI)",
+        "empresa": "Muck consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-19 00:30:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
