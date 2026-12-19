@@ -48075,5 +48075,16 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Puerto Montt, Los Lagos Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/sr-analyst-iii-cloud-engineering-at-dxc-technology-4495349701",
+        "titulo": "Sr Analyst III Cloud Engineering",
+        "empresa": "DXC Technology",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 13:14:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Sr'"
     }
 ]
