@@ -48031,5 +48031,49 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-developer-con-agentes-de-ia-at-apside-4503300610",
+        "titulo": "Software Developer con Agentes de IA",
+        "empresa": "Apside",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 06:13:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Kiro, Claude Code, AWS serverless, Amazon Bedrock, AgentCore)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/consultor-maker-fullstack-at-entel-4502550708",
+        "titulo": "Consultor Maker Fullstack",
+        "empresa": "Entel",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 06:13:08",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Las Condes, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/mle-engineer-at-drimo-4502023589",
+        "titulo": "MLE Engineer",
+        "empresa": "Drimo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-19 06:13:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Las Condes, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-de-sistemas-at-empresa-confidencial-4501485127",
+        "titulo": "Analista de Sistemas",
+        "empresa": "Empresa confidencial",
+        "fuente": "LinkedIn",
+        "ubicacion": "Puerto Montt, Los Lagos Region, Chile",
+        "fecha": "2026-12-19 06:13:10",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Puerto Montt, Los Lagos Region, Chile)"
     }
 ]
