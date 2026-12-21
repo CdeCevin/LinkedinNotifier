@@ -48168,5 +48168,60 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistentes-de-atencion-a-cliente-osorno-en-osorno-7A8E0C729668794A61373E686DCF3405",
+        "titulo": "Asistentes de Atención a Cliente",
+        "empresa": "Avos Tech",
+        "fuente": "Computrabajo",
+        "ubicacion": "Osorno, Los Lagos",
+        "fecha": "2026-12-21 00:24:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-tecnico-residente-redes-y-telecomunicaciones-reemplazo-3-semanas-santiago-en-santiago-providencia-D4C5E9FBAB27A32061373E686DCF3405",
+        "titulo": "Soporte Técnico Residente / Redes y Telecomunicaciones (Reemplazo 3 semanas)",
+        "empresa": "XinerLink",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-21 00:24:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-servicio-antofagasta-rubro-generacion-electrica-en-antofagasta-D622D512EE16FB5661373E686DCF3405",
+        "titulo": "Técnico de Servicio – Antofagasta",
+        "empresa": "GRUPO 360",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-21 00:24:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-cobranza-en-santiago-centro-719CC69E331A324161373E686DCF3405",
+        "titulo": "Asistente de Cobranza",
+        "empresa": "Avos Tech",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-21 00:24:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-servicio-quilicura-en-santiago-quilicura-5DA2F6170595C1DE61373E686DCF3405",
+        "titulo": "Técnico de Servicio",
+        "empresa": "SANY CHILE SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-21 00:24:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
