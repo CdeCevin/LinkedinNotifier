@@ -48493,5 +48493,300 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-headless-cms-at-coderio-4504838599",
+        "titulo": "Senior Software Engineer (Headless CMS)",
+        "empresa": "Coderio",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-21 23:35:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-developer-specialist-at-evertec-4504048483",
+        "titulo": "Full Stack Developer Specialist",
+        "empresa": "Evertec",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-21 23:35:48",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Las Condes, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-datos-cloud-lisit-santiago",
+        "titulo": "Ingeniero/a de Datos Cloud",
+        "empresa": "Lisit",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-21 23:35:49",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "El cargo de Ingeniero/a de Datos Cloud en Lisit puede interesar al candidato debido a su experiencia con Python, SQL, bases de datos y desarrollo backend, alineándose con su perfil de Ingeniero Civil Informático.",
+        "avisos": [
+            "Hibrido sin ciudad indicada: confirmar ciudad y dias presenciales",
+            "Tecnologias que no estan en tu CV: Airflow, Google Cloud Composer, Arquitectura medallón, BigQuery, Spark"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-net-zendesk-en-santiago-centro-349752CDD88A5D6C61373E686DCF3405",
+        "titulo": "Desarrollador backend .net Zendesk",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-informatico-multi-clientes-para-region-de-coquimbo-illapel-reemplazo-de-vacaciones-en-illapel-C09B87253A3AD8F961373E686DCF3405",
+        "titulo": "Técnico Informático Multi clientes para Región de Coquimbo (Illapel)",
+        "empresa": "SSI OUTSOURCING",
+        "fuente": "Computrabajo",
+        "ubicacion": "Illapel, Coquimbo",
+        "fecha": "2026-12-21 23:35:58",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Illapel, Coquimbo)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-electricao-control-y-proteccion-trabajo-en-niquen-en-santiago-cerrillos-82E7149CE34C4D1461373E686DCF3405",
+        "titulo": "Especialista Eléctrica/o Control y Protección",
+        "empresa": "Equans Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Cerrillos, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:58",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-area-de-informatica-en-rancagua-1ADD766AE15B52AD61373E686DCF3405",
+        "titulo": "Practicante Área de informática",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Rancagua, Libertador B. O Higgins",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Practicante'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-quimico-farmaceutico-vina-del-mar-en-vina-del-mar-FD5A03F87B3E441561373E686DCF3405",
+        "titulo": "Químico farmacéutico Viña del mar",
+        "empresa": "Grupo Integra",
+        "fuente": "Computrabajo",
+        "ubicacion": "Viña del Mar, Valparaíso",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-gestion-comercial-junior-experiencia-en-practicas-o-menor-a-2-anos-ingenieria-comercial-en-santiago-quilicura-3496CF5BD8BD85F261373E686DCF3405",
+        "titulo": "Analista de Gestión Comercial Junior (experiencia en prácticas o menor a 2 años)",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-profesional-en-ciberseguridad-y-seguridad-informatica-providencia-en-santiago-providencia-9A2B4EA3DFAB39EB61373E686DCF3405",
+        "titulo": "Práctica Profesional en Ciberseguridad y Seguridad Informática  Providencia",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicocoordinadora-en-electricidad-telecomunicaciones-informatica-o-electronica-en-santiago-centro-C31FC5680E1FB02D61373E686DCF3405",
+        "titulo": "Técnico(coordinadora) en Electricidad, Telecomunicaciones, Informatica o Electronica",
+        "empresa": "BIONIC VISION SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'coordinadora'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-mantenimiento-industrial-planta-de-procesos-x-region-de-los-lagos-en-puerto-montt-0FA6A8A29C7CC78E61373E686DCF3405",
+        "titulo": "Supervisor de Mantenimiento Industrial Planta de Procesos X Región de Los Lagos",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Puerto Montt, Los Lagos",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-torre-de-control-de-operaciones-supervisora-o-gestora-administrativoa-en-santiago-centro-C0AD16373B3C5C3561373E686DCF3405",
+        "titulo": "Torre de Control de Operaciones – Supervisor/a o Gestor/a Administrativo/a",
+        "empresa": "ECRGROUP®️",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-ti-nunoa-800000-liquido-en-santiago-nunoa-68E57BA7EA80908E61373E686DCF3405",
+        "titulo": "Soporte TI",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Ñuñoa, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-lista-de-espera-fonasa-clinica-de-vina-del-mar-en-vina-del-mar-CAF768B16217931E61373E686DCF3405",
+        "titulo": "Ejecutivo lista de espera fonasa",
+        "empresa": "Grupo Integra",
+        "fuente": "Computrabajo",
+        "ubicacion": "Viña del Mar, Valparaíso",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnologo-medico-con-mencion-en-laboratorio-mencion-en-laboratorio-clinicobioanalisis-clinico-molecular-hematologia-y-medicina-transfuncio-en-tocopilla-A8198F689DE527F861373E686DCF3405",
+        "titulo": "Tecnólogo médico con mención en laboratorio",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Tocopilla, Antofagasta",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-enfermero-gestion-cama-vina-del-mar-en-vina-del-mar-82B5669D26A89C0C61373E686DCF3405",
+        "titulo": "enfermero Gestion cama viña del mar",
+        "empresa": "Grupo Integra",
+        "fuente": "Computrabajo",
+        "ubicacion": "Viña del Mar, Valparaíso",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tens-gestion-cama-vina-del-mar-en-vina-del-mar-7EB5BF7FB0B0FD3361373E686DCF3405",
+        "titulo": "tens gestion cama viña del mar",
+        "empresa": "Grupo Integra",
+        "fuente": "Computrabajo",
+        "ubicacion": "Viña del Mar, Valparaíso",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-pmo-en-santiago-providencia-923198E608C2768161373E686DCF3405",
+        "titulo": "Líder PMO",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-643000-recepcionista-despachador-quilicura-lunes-a-viernes-en-santiago-quilicura-7FEBAAB9A66B9D4161373E686DCF3405",
+        "titulo": "$643.000 Recepcionista Despachador Quilicura Lunes a Viernes",
+        "empresa": "SOS GROUP CAPITAL HUMANO",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Quilicura, R.Metropolitana",
+        "fecha": "2026-12-21 23:35:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-web-full-stack-3953194",
+        "titulo": "Desarrollador Web Full Stack",
+        "empresa": "Prosys ingeniería",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 23:36:03",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Desarrollador Web Full Stack en Santiago bajo modalidad híbrida, que podría interesar al candidato por su experiencia previa en desarrollo backend y arquitecturas de APIs.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Modyo, .NET 8/10, Oracle"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-backend-net-zendesk-3953007",
+        "titulo": "Desarrollador Backend .Net Zendesk",
+        "empresa": "Kibernum",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 23:36:10",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Zendesk, ASP.NET, Docker, Azure Cloud, Oracle)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-full-stack-proyecto-3-meses-3953070",
+        "titulo": "Desarrollador/a Full Stack – Proyecto 3",
+        "empresa": "Tiendas mass",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 23:36:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/arquitecto-de-soluciones-senior-3953300",
+        "titulo": "Arquitecto de soluciones Senior",
+        "empresa": "It hunters",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 23:36:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-estadistica-hospitalaria-grd-3953130",
+        "titulo": "Analista Estadística Hospitalaria (GRD)",
+        "empresa": "Empresa de salud",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 23:36:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/jefe-de-operaciones-3952923",
+        "titulo": "Jefe de Operaciones",
+        "empresa": "Meli meló (mut)",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 23:36:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
