@@ -48223,5 +48223,275 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/consultor-a-sap-vim-senior-%E2%80%93-opentext-vim-rancagua-santiago-at-scl-consultores-4504811856",
+        "titulo": "Consultor/a SAP VIM Senior – OpenText VIM - Rancagua - Santiago",
+        "empresa": "SCL Consultores",
+        "fuente": "LinkedIn",
+        "ubicacion": "Rancagua, O'Higgins Region, Chile",
+        "fecha": "2026-12-21 16:54:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/ingeniero-analista-de-soporte-nivel-2-agilistik-santiago",
+        "titulo": "Ingeniero Analista de Soporte Nivel 2",
+        "empresa": "Agilistik",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-21 16:54:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/ingeniero-endpoint-y-seguridad-lisit-santiago",
+        "titulo": "Endpoint Security Engineer",
+        "empresa": "Lisit",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-21 16:54:44",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/ingeniero-de-redes-y-seguridad-lisit-santiago",
+        "titulo": "Ingeniero de Redes y Seguridad",
+        "empresa": "Lisit",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-21 16:54:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-frontend-react-nivel-junior-en-santiago-las-condes-B4AB2FED75C9C8BF61373E686DCF3405",
+        "titulo": "Desarrollador FrontEnd React, Nivel Junior.",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:49",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador FrontEnd React Junior en Las Condes que podría interesar al candidato por su experiencia previa en desarrollo web y tecnologías de frontend.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-gestor-de-recursos-humanos-lo-barnechea-en-santiago-lo-barnechea-8F7121B7089BA6F561373E686DCF3405",
+        "titulo": "Gestor de recursos humanos – Lo Barnechea",
+        "empresa": "Almar Water Servicios Latam",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Lo Barnechea, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-proyectos-las-condes-en-santiago-las-condes-1D0C15A26358570861373E686DCF3405",
+        "titulo": "Jefe de Proyectos",
+        "empresa": "Talentfinder",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarioa-de-envase-especializadoa-senior-en-santiago-independencia-D6E247FFD0E005A161373E686DCF3405",
+        "titulo": "Operario/a de Envase Especializado/a Senior",
+        "empresa": "FEMSA SALUD",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Independencia, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-soporte-y-mantenimiento-de-impresoras-en-santiago-providencia-6D99E1D2162AC87C61373E686DCF3405",
+        "titulo": "Técnico en soporte y mantenimiento de impresoras",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-alumno-en-practica-soporte-y-redes-en-santiago-centro-C4FCCEA17266B3B361373E686DCF3405",
+        "titulo": "Alumno en Practica / Soporte y Redes",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-digitadora-santiago-centro-en-santiago-centro-3852ACE8BF4C1DA761373E686DCF3405",
+        "titulo": "Digitador/a",
+        "empresa": "NEWREST CHILE",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-ventas-para-impresion-y-tecnologia-hp-retail-calama-turno-full-time-42-hrs-en-calama-DD602E83D1E44C5261373E686DCF3405",
+        "titulo": "Especialista en Ventas para Impresión y Tecnología HP Retail Calama",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Calama, Antofagasta",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-terreno-en-puerto-montt-316825C43D02F45061373E686DCF3405",
+        "titulo": "Técnico en Terreno",
+        "empresa": "TECNOSERVICIOS LTDA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Puerto Montt, Los Lagos",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-senior-next-nest-nodejs-y-react-full-ingles-2929297",
+        "titulo": "Desarrollador senior next, nest, Node.JS y",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-programador-react-2995493",
+        "titulo": "Analista Programador REACT",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-senior-nodejs-nextjs-13-y-react-hibrido-3276293",
+        "titulo": "Desarrollador SENIOR Node.js Next.js 13 y",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'SENIOR'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-senior-fullstack-nodejs-react-y-nextjs-13-hibrido-3066367",
+        "titulo": "Programador Senior Fullstack(node.js,React y Next.js 13)",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/qa-automatizador-experiencia-playwright-100-remoto-bilinguee-3282645",
+        "titulo": "QA Automatizador experiencia playwright (100% Remoto",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'bilingüe'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/developer-integraciones-senior-zendesk-excluyente-modalidad-remota-3952449",
+        "titulo": "Developer integraciones Senior  Zendesk (excluyente) modalidad",
+        "empresa": "Valor Único",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:54:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/mecanico-a-soldador-3952580",
+        "titulo": "Mecánico(a) Soldador",
+        "empresa": "Mecánico(a) soldador",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Antofagasta",
+        "fecha": "2026-12-21 16:54:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-web-scrapimg-hibrido-3670299",
+        "titulo": "Programador web scrapimg (híbrido)",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:55:16",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Programador Web Scraping en Santiago bajo modalidad híbrida, el cual le podría interesar al candidato debido a su experiencia comprobada en scraping y desarrollo backend en uno de sus proyectos principales.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-soporte-informatico-presencial-3873415",
+        "titulo": "Encargado de Soporte informático(presencial)",
+        "empresa": "Consistor chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:55:20",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/especialista-en-gobierno-de-accesos-sap-3945681",
+        "titulo": "Especialista en Gobierno de Accesos SAP",
+        "empresa": "Go tecnologia",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:55:20",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/soporte-it-nivel-1-y-2-3952839",
+        "titulo": "Soporte IT nivel 1 y 2",
+        "empresa": "Bluelink  international chile",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-21 16:55:20",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
     }
 ]
