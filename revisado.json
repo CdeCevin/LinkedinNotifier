@@ -49283,5 +49283,401 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-web-full-stack-at-prosys-4505462238",
+        "titulo": "Desarrollador Web Full Stack",
+        "empresa": "Prosys",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:30",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-at-topsort-4504490851",
+        "titulo": "Senior Software Engineer",
+        "empresa": "Topsort",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:30",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-senior-at-eva-learning-4503503665",
+        "titulo": "Full stack senior",
+        "empresa": "EVA-Learning",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:30",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-backend-python-semi-senior-at-experis-chile-4505418694",
+        "titulo": "Desarrollador Backend Python Semi senior",
+        "empresa": "Experis Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:30",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/especialista-en-desarrollo-at-seguros-sura-4503196755",
+        "titulo": "Especialista en desarrollo",
+        "empresa": "Seguros SURA",
+        "fuente": "LinkedIn",
+        "ubicacion": "Providencia, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:30",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Providencia, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-security-platform-at-sezzle-4487928979",
+        "titulo": "Senior Software Engineer, Security Platform",
+        "empresa": "Sezzle",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-android-engineer-at-jobgether-4504449054",
+        "titulo": "Senior Android Engineer",
+        "empresa": "Jobgether",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 21:58:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-azure-frontend-at-r-y-c-consultores-asociados-4503503117",
+        "titulo": "Desarrollador Azure Frontend",
+        "empresa": "R y C Consultores Asociados",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido con 3 dias presenciales en Santiago",
+        "avisos": [
+            "Piden 3 años de experiencia"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/sr-frontend-engineer-at-coderio-4505446003",
+        "titulo": "Sr Frontend Engineer",
+        "empresa": "Coderio",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-22 21:58:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Sr'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-backend-frontend-y-mobile-ingenieros-cloud-devops-y-arquitectos-de-soluciones-semi-senior-y-senior-at-zenta-group-4504600683",
+        "titulo": "Full Stack, Backend, Frontend y Mobile, Ingenieros Cloud, DevOps y Arquitectos de Soluciones Semi Senior y Senior",
+        "empresa": "Zenta Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-mobile-senior-at-it-smart-%E2%80%A2-especialistas-en-servicios-ti-4505400601",
+        "titulo": "Desarrollador Mobile Senior",
+        "empresa": "IT SMART • Especialistas en Servicios TI",
+        "fuente": "LinkedIn",
+        "ubicacion": "Provincia de Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-de-tecnologia-de-inversiones-at-larrainvial-4505468171",
+        "titulo": "Analista de Tecnologia de Inversiones",
+        "empresa": "LarrainVial",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:37",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-a-ia-at-salfacorp-4505407045",
+        "titulo": "Ingeniero(a) IA",
+        "empresa": "SalfaCorp",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:38",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Las Condes, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/data-engineer-ii-credit-reporting-at-sezzle-4487942670",
+        "titulo": "Data Engineer II, Credit Reporting",
+        "empresa": "Sezzle",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/dataops-senior-at-empresa-confidencial-4504814084",
+        "titulo": "DataOps Senior",
+        "empresa": "Empresa confidencial",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 21:58:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-de-soporte-inform%C3%A1tico-at-lisit-4504477425",
+        "titulo": "Analista de Soporte Informático",
+        "empresa": "LISIT",
+        "fuente": "LinkedIn",
+        "ubicacion": "Maule, Maule Region, Chile",
+        "fecha": "2026-12-22 21:58:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-frontend-ux-ui-lisit-remote",
+        "titulo": "Desarrollador Front-end / UX/UI",
+        "empresa": "Lisit",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-22 21:58:40",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Next.js, HTML, CSS, Figma, Lighthouse)"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/data-engineer-junior-semi-senior-lisit-santiago-ab34",
+        "titulo": "Data Engineer Junior",
+        "empresa": "Lisit",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-22 21:58:44",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Buscan Data Engineer Junior para pipelines ETL/ELT y Google Cloud, un rol técnico en desarrollo e integración de datos que podría interesarle al candidato por su sólida base en Python y backend.",
+        "avisos": [
+            "Hibrido sin ciudad indicada: confirmar ciudad y dias presenciales",
+            "Tecnologias que no estan en tu CV: Docker, Composer (Airflow), Cloud Run, Terraform, Dataform"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-presencial-santiago-en-santiago-centro-9977AE04EE62353B61373E686DCF3405",
+        "titulo": "Desarrollador presencial Santiago",
+        "empresa": "Tricot S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-22 21:58:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (JEE Springboot, PHP 8+, SOAP, OpenApi v3, Oracle Service Bus)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-cobol-presencial-en-santiago-providencia-F82897EE8809086261373E686DCF3405",
+        "titulo": "Desarrollador cobol",
+        "empresa": "TicMoAI",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-22 21:58:53",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Providencia, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladores-net-ia-jornada-hibrida-en-santiago-las-condes-448206CCFAF8671361373E686DCF3405",
+        "titulo": "Desarrolladores .NET / IA",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-22 21:58:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Exige ingles hablado o de uso diario"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-tecnico-mecanica-la-negra-antofagasta-en-antofagasta-00D55ED4F0DADB6F61373E686DCF3405",
+        "titulo": "Programador Técnico (Mecánica)",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-22 21:58:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Antofagasta, Antofagasta)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-dba-sql-server-semi-senior-en-santiago-centro-69D85D050628658961373E686DCF3405",
+        "titulo": "DBA SQL Server Semi Senior",
+        "empresa": "Patagua Tech",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-22 21:58:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-mesa-de-ayuda-soporte-ti-modalidad-presencial-ingles-avanzado-oral-y-escrito-en-santiago-centro-D88ACACB8F5099C261373E686DCF3405",
+        "titulo": "Técnico Mesa de Ayuda / Soporte TI Modalidad presencial",
+        "empresa": "Valor Unico",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Mesa de Ayuda'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-senior-de-disciplina-civil-estructural-region-ohiggins-en-santiago-providencia-036923F45DEC25F661373E686DCF3405",
+        "titulo": "Ingeniero/a Senior de Disciplina Civil Estructural",
+        "empresa": "J.E.J INGENIERIA S.A",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-proteccionista-sse-en-santiago-lo-barnechea-58D7751B03596BC661373E686DCF3405",
+        "titulo": "Ingeniero Proteccionista SSE",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Lo Barnechea, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-protecciones-planta-en-santiago-lo-barnechea-4BD13E94A487120861373E686DCF3405",
+        "titulo": "Ingeniero de Protecciones Planta",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Lo Barnechea, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargado-control-de-documentos-en-antofagasta-BB6894C8A4DA51F361373E686DCF3405",
+        "titulo": "Encargado Control de Documentos",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-soporte-sistemas-logistica-pudahuel-en-santiago-providencia-88391E036D0E81A061373E686DCF3405",
+        "titulo": "Técnico Soporte Sistemas Logística / Pudahuel",
+        "empresa": "Team-Work",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-despacho-en-rancagua-14ED816E5FEEF2F561373E686DCF3405",
+        "titulo": "Coordinador Despacho",
+        "empresa": "Agrosuper S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Rancagua, Libertador B. O Higgins",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-en-terreno-para-la-iv-region-con-vehiculo-propio-coquimbo-la-serena-en-la-serena-AF0D7CB51CF7DCB861373E686DCF3405",
+        "titulo": "Supervisor en terreno para la IV Región con vehículo propio",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "La Serena, Coquimbo",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-soporte-de-aplicaciones-it-en-santiago-las-condes-DAB276B91365561E61373E686DCF3405",
+        "titulo": "Analista de Soporte de Aplicaciones IT",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-risk-y-fraud-data-analyst-bilingue-en-santiago-huechuraba-BCE31250C47292A661373E686DCF3405",
+        "titulo": "Risk y Fraud Data Analyst Bilingüe",
+        "empresa": "BCTecnología",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-22 21:59:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Bilingüe'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-de-aplicaciones-fullstack-azure-cloud-3953724",
+        "titulo": "Desarrollador de Aplicaciones FullStack Azure Cloud)",
+        "empresa": "Muck consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-22 21:59:34",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador FullStack Azure Cloud en modalidad híbrida en Santiago, enfocado en .NET y microservicios, interesante para el candidato ya que se encuentra aprendiendo actualmente C# y .NET.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Azure, AKS, Azure DevOps, SonarQube, Veracode"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnico-especialista-en-energia-coquimbo-3950666",
+        "titulo": "Técnico especialista en Energía - Coquimbo.",
+        "empresa": "Icetel",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Coquimbo",
+        "fecha": "2026-12-22 21:59:38",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
