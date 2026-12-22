@@ -49056,5 +49056,232 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-at-grupo-falabella-4505420253",
+        "titulo": "Senior Software Engineer",
+        "empresa": "Grupo Falabella",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 16:44:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-fullstack-java-angular-at-apiux-tech-4505401141",
+        "titulo": "Desarrollador/a Fullstack (Java / Angular)",
+        "empresa": "Apiux Tech",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 16:44:54",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/engagement-manager-remote-latin-america-field-nine-group-remote",
+        "titulo": "Engagement Manager",
+        "empresa": "Field Nine Group",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-tecnico-informatico-antofagasta-en-antofagasta-290D89E64BC97EE661373E686DCF3405",
+        "titulo": "Soporte Técnico Informático  (Antofagasta)",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-encargado-de-internet-en-santiago-renca-7D9D72BEFFFD8F8361373E686DCF3405",
+        "titulo": "Asistente Administrativo",
+        "empresa": "Bix S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Renca, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-product-manager-tecnologia-e-innovacion-educativa-en-santiago-huechuraba-0B4A457F49B8C59961373E686DCF3405",
+        "titulo": "Product Manager – Tecnología e Innovación Educativa",
+        "empresa": "Webclass Learning Management System Ltda.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-operaciones-y-desarrollo-tecnico-tecnologia-educativa-en-santiago-huechuraba-0B1B2DDEDB7B15E761373E686DCF3405",
+        "titulo": "Jefe/a de Operaciones y Desarrollo Técnico – Tecnología Educativa",
+        "empresa": "Webclass Learning Management System Ltda.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Jefe'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-mesa-de-ayuda-soporte-ti-modalidad-presencial-en-santiago-centro-9CDAD8F324B168EB61373E686DCF3405",
+        "titulo": "Técnico Mesa de Ayuda / Soporte TI",
+        "empresa": "Valor Unico",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Mesa de Ayuda'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-estudiante-en-practica-tecnico-superior-en-redes-y-telecomunicaciones-en-santiago-centro-385823F011B1255F61373E686DCF3405",
+        "titulo": "Estudiante en Práctica Técnico Superior en Redes y Telecomunicaciones",
+        "empresa": "Productos San Camilo S.A",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-superior-en-telecomunicaciones-o-informatica-gestor-de-incidentes-y-data-center-colina-en-colina-082E8DE5000F13FA61373E686DCF3405",
+        "titulo": "Técnico Superior en Telecomunicaciones o Informática",
+        "empresa": "XinerLink",
+        "fuente": "Computrabajo",
+        "ubicacion": "Colina, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Colina, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-proyectos-visitas-dentro-de-santiago-y-regiones-en-santiago-providencia-CAB38134C69C382761373E686DCF3405",
+        "titulo": "Jefe(a) de Proyectos",
+        "empresa": "DFV INGENIERIA Y GESTIÓN",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-22 16:44:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-de-infraestructura-ti-n3-en-rancagua-CED347AEEE12FCE361373E686DCF3405",
+        "titulo": "Especialista de Infraestructura TI N3",
+        "empresa": "GRUPOINTELSIS SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Rancagua, Libertador B. O Higgins",
+        "fecha": "2026-12-22 16:44:58",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-en-terreno-n2-salones-y-audiovisual-en-rancagua-FAD2735275BE408361373E686DCF3405",
+        "titulo": "Técnico de Soporte en Terreno N2 – Salones y Audiovisual",
+        "empresa": "GRUPOINTELSIS SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Rancagua, Libertador B. O Higgins",
+        "fecha": "2026-12-22 16:45:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-en-terreno-n2-equipos-y-redes-en-rancagua-FE7A684A65DACEB561373E686DCF3405",
+        "titulo": "Técnico de Soporte en Terreno N2 – Equipos y Redes",
+        "empresa": "GRUPOINTELSIS SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Rancagua, Libertador B. O Higgins",
+        "fecha": "2026-12-22 16:45:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-seguridad-y-proteccion-de-activos-en-san-bernardo-B4966252CD9E748C61373E686DCF3405",
+        "titulo": "Analista de Datos Seguridad y Protección de Activos",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "San Bernardo, R.Metropolitana",
+        "fecha": "2026-12-22 16:45:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (San Bernardo, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-buscamos-especialista-crm-en-santiago-huechuraba-1F389D4A3B77345C61373E686DCF3405",
+        "titulo": "Buscamos Especialista CRM",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-22 16:45:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-full-stack-remoto-100-nextjs-mysql-agentes-3953591",
+        "titulo": "DESARROLLADOR FULL STACK  – REMOTO 100%",
+        "empresa": "Partnerh",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-22 16:45:07",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Full Stack 100% remoto en Partnerh que le podría interesar al candidato por su experiencia en desarrollo backend, APIs y sistemas.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: Next.js, Docker, AWS, Github Actions"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-de-software-3953582",
+        "titulo": "Ingeniero de Software",
+        "empresa": "Sercomed s.a.",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-22 16:45:13",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Buscan Ingeniero de Software para desarrollo backend, APIs y automatización con modalidad híbrida en Santiago Centro, un cargo enfocado en innovación y transformación digital que le interesa por su experiencia en desarrollo y motores backend.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago Centro): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: AWS, Azure, Go, Cursor, Claude Code"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/arquitecto-de-aplicaciones-azure-cloud-3953614",
+        "titulo": "Arquitecto de Aplicaciones Azure Cloud",
+        "empresa": "Muck consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-22 16:45:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Arquitecto'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/practica-recursos-humanos-3626677",
+        "titulo": "PRACTICA RECURSOS HUMANOS",
+        "empresa": "Kapgroup servicios profesionales",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-22 16:45:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
