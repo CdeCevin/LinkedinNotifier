@@ -48788,5 +48788,273 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/backend-engineer-payroll-country-expansion-team-gmt-3-to-gmt-5-at-deel-4503133607",
+        "titulo": "Backend Engineer - Payroll Country Expansion team (GMT-3 to GMT-5)",
+        "empresa": "Deel",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 07:32:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-android-engineer-remote-chile-at-kake-4503151099",
+        "titulo": "Senior Android Engineer - Remote - Chile",
+        "empresa": "Kake",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 07:32:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-lead-python-engineer-remote-latam-at-mimica-4504899361",
+        "titulo": "Senior/Lead Python Engineer - Remote (LATAM)",
+        "empresa": "Mimica",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 07:32:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-programador-a-middle-php-laravel-java-at-valio-4504847525",
+        "titulo": "Analista Programador/a Middle (PHP Laravel / Java)",
+        "empresa": "Valio",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:32:52",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (PHP, Laravel, Java 21, PostgreSQL, Docker)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ai-engineer-senior-at-webdox-legal-4504829666",
+        "titulo": "AI Engineer Senior",
+        "empresa": "Webdox Legal",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:32:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/guidewire-xcenter-developer-at-gft-technologies-4503126579",
+        "titulo": "Guidewire xCenter Developer",
+        "empresa": "GFT Technologies",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 07:32:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Fluent English'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-backend-python-senior-at-stefanini-group-4502471466",
+        "titulo": "Desarrollador Backend Python Senior",
+        "empresa": "Stefanini Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:32:55",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/consultor-a-sap-abap-mm-at-seidor-4504867925",
+        "titulo": "Consultor/a SAP ABAP-MM",
+        "empresa": "SEIDOR",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:32:57",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (SAP ABAP, SAP MM, BAPI, BADI, IDoc)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/search-ml-engineer-at-tata-consultancy-services-4504883256",
+        "titulo": "Search & ML Engineer",
+        "empresa": "Tata Consultancy Services",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-desarrollador-oracle-at-stefanini-latam-4502435516",
+        "titulo": "Analista Desarrollador Oracle",
+        "empresa": "Stefanini LATAM",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-22 07:33:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Oracle)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-shopify-at-it-hunter-4504011749",
+        "titulo": "Líder Técnico Shopify",
+        "empresa": "IT Hunter",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/staff-engineer-soluciones-digitales-at-cmpc-4504834290",
+        "titulo": "Staff Engineer Soluciones Digitales",
+        "empresa": "CMPC",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Area",
+        "fecha": "2026-12-22 07:33:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Staff'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-a-cloud-gcp-agentes-de-ia-en-producci%C3%B3n-e-idp-at-zenta-group-4504066054",
+        "titulo": "Ingeniero/a Cloud GCP | Agentes de IA en producción e IDP",
+        "empresa": "Zenta Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-java-cl-at-imagemaker-4504118568",
+        "titulo": "Líder Técnico Java - CL",
+        "empresa": "Imagemaker",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Líder'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/lead-confluent-engineer-at-softserve-4504028613",
+        "titulo": "Lead Confluent Engineer",
+        "empresa": "SoftServe",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 07:33:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/data-engineer-3-a%C3%B1os-de-experiencia-contrato-indefinido-at-seidor-4504866861",
+        "titulo": "Data Engineer 3 años de experiencia. Contrato indefinido",
+        "empresa": "SEIDOR",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:06",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Data Engineer en Seidor (Las Condes) con modalidad híbrida, que requiere 3 años de experiencia y manejo de Python, SQL, AWS y Azure; de interés para el candidato por su formación en ingeniería civil informática y experiencia en desarrollo backend y bases de datos.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Tecnologias que no estan en tu CV: AWS, Azure, T-SQL, Talend, Apache Airflow"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-legados-at-accenture-chile-4502064957",
+        "titulo": "Líder Técnico Legados",
+        "empresa": "Accenture Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-devops-platform-engineer-remote-chile-at-kake-4503131830",
+        "titulo": "Senior DevOps/Platform Engineer - Remote - Chile",
+        "empresa": "Kake",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-22 07:33:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-gcp-at-tecnova-it-solutions-4504807628",
+        "titulo": "Ingeniero GCP",
+        "empresa": "Tecnova IT Solutions",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/l%C3%ADder-t%C3%A9cnico-senior-tech-lead-at-innomar-4504059980",
+        "titulo": "Líder Técnico Senior (Tech Lead)",
+        "empresa": "Innomar",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-22 07:33:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-implementador-comercial-en-terreno-850000-temuco-vehiculo-propio-en-temuco-0463B6AA8650A19E61373E686DCF3405",
+        "titulo": "Implementador Comercial en Terreno $850.000",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Temuco, Araucanía",
+        "fecha": "2026-12-22 07:33:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-servicio-tecnico-equipos-de-bebidas-en-santiago-centro-E48640A6AE91BC6961373E686DCF3405",
+        "titulo": "Técnico de Servicio Técnico – Equipos de Bebidas.",
+        "empresa": "Cygnus",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-22 07:33:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-conductor clase-a2-antigua-o-a4-profesional-en-colina-A8820F28E768F72E61373E686DCF3405",
+        "titulo": "Conductor clase A2 antigua o A4 profesional",
+        "empresa": "Avos Tech",
+        "fuente": "Computrabajo",
+        "ubicacion": "Colina, R.Metropolitana",
+        "fecha": "2026-12-22 07:33:12",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-servicio--faena-minera-andina-andina-los-andes-en-los-andes-5924A41A24C13E6F61373E686DCF3405",
+        "titulo": "Técnico de Servicio    Faena Minera Andina",
+        "empresa": "Wilkendorf EST",
+        "fuente": "Computrabajo",
+        "ubicacion": "Los Andes, Valparaíso",
+        "fecha": "2026-12-22 07:33:12",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
