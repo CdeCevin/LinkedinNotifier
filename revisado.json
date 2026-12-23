@@ -49745,5 +49745,82 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Valparaíso)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-backend-java-at-jobgether-4504677105",
+        "titulo": "Senior - Backend Java",
+        "empresa": "Jobgether",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-23 12:19:38",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-fullstack-java-react-senior-at-jobgether-4504657751",
+        "titulo": "Desarrollador FullStack Java / React - Senior",
+        "empresa": "Jobgether",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-23 12:19:38",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-rust-payward-services-at-payward-4497603900",
+        "titulo": "Senior Software Engineer - Rust - Payward Services",
+        "empresa": "Payward",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-23 12:19:38",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-agent-systems-at-payward-4497299880",
+        "titulo": "Senior Software Engineer – Agent Systems",
+        "empresa": "Payward",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-23 12:19:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-%E2%80%94-integrations-crawler-at-checkr-inc-4496792215",
+        "titulo": "Senior Software Engineer — Integrations, Crawler",
+        "empresa": "Checkr, Inc.",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-23 12:19:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladores-full-stack-net-experiencia-en-ia-en-santiago-las-condes-4E9AB5A0C9E71F5B61373E686DCF3405",
+        "titulo": "Desarrolladores Full Stack .NET",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-23 12:19:40",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Exige ingles hablado o de uso diario"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrolladores-full-stack-net-dominio-de-ingles-conversacional-3954068",
+        "titulo": "Desarrolladores Full Stack .NET / Dominio",
+        "empresa": "Abenis",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-23 12:19:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Ingles Conversacional'"
     }
 ]
