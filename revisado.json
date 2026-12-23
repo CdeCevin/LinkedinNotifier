@@ -49679,5 +49679,71 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ingeniero-de-software-java-trabajo-remoto-ref%23313075-at-bairesdev-4505600084",
+        "titulo": "Ingeniero de Software Java - Trabajo Remoto | REF#313075",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-23 03:20:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Exige ingles hablado o de uso diario"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-full-stack-next-js-%C2%B7-node-js-%C2%B7-ia-ag%C3%A9ntica-at-witi-4504612527",
+        "titulo": "Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica)",
+        "empresa": "WiTI",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-23 03:20:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 4+ años de experiencia"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/ux-fullstack-developer-at-accenture-chile-4504612750",
+        "titulo": "UX/Fullstack Developer",
+        "empresa": "Accenture Chile",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-23 03:20:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago, Santiago Metropolitan Region, Chile)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-alumno-en-practica-soporte-ti-santiago-en-santiago-centro-8CFC20FAD3E3CEE061373E686DCF3405",
+        "titulo": "Alumno en Práctica, Soporte TI",
+        "empresa": "STCasablanca",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-23 03:20:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Alumno en Práctica'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-control-de-gestion-en-santiago-centro-3A444344147C0F5961373E686DCF3405",
+        "titulo": "Analista Control de Gestión",
+        "empresa": "MARSOL S A",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-23 03:20:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-en-informatica-desarrollo-ia-para-la-quinta-region-3919242",
+        "titulo": "Ingeniero en Informática desarrollo IA para",
+        "empresa": "Importante empresa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Valparaíso",
+        "fecha": "2026-12-23 03:20:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Valparaíso)"
     }
 ]
