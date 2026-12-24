@@ -51066,5 +51066,85 @@
             "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
             "Tecnologias que no estan en tu CV: Jira, Postman, Jmeter, Testlink"
         ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-back-end-java-python-at-dynamic-devs-4505207942",
+        "titulo": "Desarrollador/a Back-end (Java/Python)",
+        "empresa": "Dynamic Devs",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 23:28:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-front-end-react-angular-at-dynamic-devs-4505208913",
+        "titulo": "Desarrollador/a Front-end (React/angular)",
+        "empresa": "Dynamic Devs",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 23:29:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/uipath-engineer-at-itransition-group-4442899671",
+        "titulo": "UiPath Engineer",
+        "empresa": "Itransition Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-24 23:29:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Advanced English'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-psicologoa-de-convivencia-escolar-en-concepcion-8086705657F72F2261373E686DCF3405",
+        "titulo": "Psicólogo/a de Convivencia Escolar",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Concepción, Bíobío",
+        "fecha": "2026-12-24 23:29:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-inspectora-en-concepcion-AC1742F368579E8161373E686DCF3405",
+        "titulo": "Inspector/a",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Concepción, Bíobío",
+        "fecha": "2026-12-24 23:29:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-orientadora-en-concepcion-5612AF92C3B8FCE661373E686DCF3405",
+        "titulo": "Orientador/a",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Concepción, Bíobío",
+        "fecha": "2026-12-24 23:29:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-movil-con-experiencia-en-ios-remoto-3954997",
+        "titulo": "Desarrollador (a) móvil con experiencia en",
+        "empresa": "Consitor reclutamiento",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 23:29:05",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Mobile Semi Senior enfocado en React Native y Expo, ideal para el candidato debido a su experiencia en desarrollo full stack y manejo de React Native.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: Expo, GitFlow"
+        ]
     }
 ]
