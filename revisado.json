@@ -50618,5 +50618,453 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-fullstack-java-react-cloud-oci-at-apiux-tech-4505948566",
+        "titulo": "Desarrollador Fullstack (Java/React) - Cloud OCI",
+        "empresa": "Apiux Tech",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 17:44:47",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Java Spring Boot, Oracle PL/SQL, Oracle Cloud Infrastructure (OCI))"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-senior-java-angular-at-eva-learning-4504213331",
+        "titulo": "Full stack senior JAVA / ANGULAR",
+        "empresa": "EVA-Learning",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 17:44:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-rust-payward-services-at-payward-4496925450",
+        "titulo": "Software Engineer - Rust - Payward Services",
+        "empresa": "Payward",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-24 17:44:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/app-cloud-development-at-r-y-c-consultores-asociados-4504227082",
+        "titulo": "App & Cloud Development",
+        "empresa": "R y C Consultores Asociados",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 17:45:02",
+        "calza": true,
+        "nivel": "cercano",
+        "motivo": "Cargo de Ingeniero Desarrollo de Aplicaciones y Cloud en Las Condes que podría interesar al candidato debido a su experiencia en backend y desarrollo full-stack, incluyendo C# y .NET que se encuentran en su aprendizaje actual.",
+        "avisos": [
+            "Piden 3 años de experiencia",
+            "Hibrido en Santiago (Las Condes): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Vue.js, AWS Certified Cloud Practitioner, AWS CDK, GitHub Actions, Secure Pipelines"
+        ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/mobile-developer-senior-ios-android-hibrido-at-stefanini-group-4504989860",
+        "titulo": "Mobile Developer Senior (iOS / Android - HIBRIDO",
+        "empresa": "Stefanini Group",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 17:45:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-bizagi-sr-at-stefanini-latam-4504989743",
+        "titulo": "Desarrollador Bizagi Sr",
+        "empresa": "Stefanini LATAM",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 17:45:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Sr'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/jefe-a-de-desarrollo-de-inteligencia-artificial-ai-engineering-lead-at-confidencial-4506180534",
+        "titulo": "Jefe/a de Desarrollo de Inteligencia Artificial (AI Engineering Lead)",
+        "empresa": "Confidencial",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-24 17:45:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Jefe'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-y-control-planta-chacabuco-en-colina-538BE73094A0CEAB61373E686DCF3405",
+        "titulo": "Programador y Control / Planta Chacabuco",
+        "empresa": "PROMET SERVICIOS SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Colina, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Colina, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-business-developer-servicios-payroll-en-santiago-las-condes-56F14144AAAA520961373E686DCF3405",
+        "titulo": "Business Developer Servicios Payroll",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:06",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-nochero-asistente-sucursal-portugal-en-santiago-centro-88426E763DBDDAA461373E686DCF3405",
+        "titulo": "Nochero Asistente",
+        "empresa": "Estacionamientos Central Parking System Chile S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-chofer-de-minibus-parada-de-planta-ii-region-en-antofagasta-7C8DA0C13391EBFC61373E686DCF3405",
+        "titulo": "Chofer de Minibús",
+        "empresa": "United Sistema de Tuberías Ltda.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-prevencion-de-riesgos-presencial-en-santiago-vitacura-710DF38811A8B4B361373E686DCF3405",
+        "titulo": "Jefe de Prevención de Riesgos Presencial",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-servicio-en-santiago-centro-88A4DFF93E94F84461373E686DCF3405",
+        "titulo": "Jefe de Servicio",
+        "empresa": "MM ASESORIAS",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-service-manager-en-santiago-centro-64D94D4C1D07B1C861373E686DCF3405",
+        "titulo": "Service Manager",
+        "empresa": "MM ASESORIAS",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lead-cybersecurity-en-santiago-las-condes-37560CB349F7138761373E686DCF3405",
+        "titulo": "Lead Cybersecurity",
+        "empresa": "RIPLEY",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-customer-service-en-santiago-vitacura-67AFC21227193F6D61373E686DCF3405",
+        "titulo": "Analista Customer Service",
+        "empresa": "Grupo Tawa",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-adquisicion-de-talento-y-desarrollo-organizacional-en-lampa-BE138FCFE8ABA59D61373E686DCF3405",
+        "titulo": "Jefe(a) de adquisición de talento y Desarrollo Organizacional",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Lampa, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Jefe'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-mantenimiento-de-impresoras-en-santiago-providencia-2CEE7179D7B86BE461373E686DCF3405",
+        "titulo": "Técnico en mantenimiento de impresoras",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-back-office-y-control-interno-santiago-en-santiago-centro-2CB2CFDFF6631E3D61373E686DCF3405",
+        "titulo": "Asistente Back Office y Control Interno",
+        "empresa": "Progesys",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:09",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-automatizacion-y-datos-junior-en-santiago-las-condes-BBF1742027000E4B61373E686DCF3405",
+        "titulo": "Analista de Automatización y Datos Junior",
+        "empresa": "Assetplan",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:14",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Analista de Automatización y Datos Junior enfocado en Python, SQL e IA, ideal para el candidato debido a su experiencia backend, desarrollo de APIs y automatización de procesos.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: pandas"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-tecnico-administrativo-del-area-de-tecnologias-de-la-informacion-y-comunicaciones-antofagasta-en-mejillones-D7E020FD091AAEE361373E686DCF3405",
+        "titulo": "Asistente Técnico Administrativo del área de Tecnologías de la Información y Comunicaciones",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Mejillones, Antofagasta",
+        "fecha": "2026-12-24 17:45:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-instalador-sistemas-de-seguridad-y-telecomunicaciones-en-santiago-centro-2CDF9BA799AB428E61373E686DCF3405",
+        "titulo": "Técnico Instalador (Sistemas de Seguridad y Telecomunicaciones)",
+        "empresa": "BIONIC VISION SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago Centro, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-senior-de-infraestructura-ti-y-cloud-en-santiago-maipu-06684AD88957900B61373E686DCF3405",
+        "titulo": "Especialista Senior de Infraestructura TI y Cloud",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Maipú, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-de-taller-las-condes-en-santiago-las-condes-44D9EF6102D8755861373E686DCF3405",
+        "titulo": "Administrativo/a de Taller",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-24 17:45:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-apps-cloud-net-react-vuejs-3954807",
+        "titulo": "Desarrollador/a Apps & Cloud  .NET +",
+        "empresa": "Ryc consultores",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:18",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador/a Apps & Cloud centrado en .NET y React/Vue.js en Santiago, compatible dado que el candidato está aprendiendo actualmente C# y .NET.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Vue.js, Bash, AWS Certified Cloud Practitioner, AWS CDK, GitHub Actions"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/business-developer-antofagasta-gauss-control-3954894",
+        "titulo": "Business Developer Antofagasta - Gauss Control",
+        "empresa": "Renee rpo asistido para..",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Antofagasta",
+        "fecha": "2026-12-24 17:45:21",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Antofagasta)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/qa-funcional-3954745",
+        "titulo": "QA Funcional",
+        "empresa": "3it",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:25",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Jira Xray, SoapUI, Jenkins, Bamboo, Gherkin)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/developer-mobile-3947921",
+        "titulo": "Developer Mobile",
+        "empresa": "Socius spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:29",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Swift, Kotlin, Jetpack Compose, SwiftUI, Flutter o React Native segun equivalencia pero pide nativo)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/qa-automatizador-junior-3751042",
+        "titulo": "QA Automatizador Junior",
+        "empresa": "Technology solutions",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:32",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de QA Automatizador Junior en Santiago bajo modalidad híbrida, el cual le podría interesar al candidato debido a su experiencia comprobada en testing automatizado (E2E y carga).",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Selenium"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-funcional-jr-3874088",
+        "titulo": "ANALISTA QA FUNCIONAL JR",
+        "empresa": "Technology solutions",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:38",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Analista QA Funcional Jr en modalidad híbrida en Santiago que exige conocimientos en APIs, SQL y herramientas de prueba, un área afín al perfil backend y testing automatizado del candidato.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Jira, Postman, Jmeter, Testlink, Oracle"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-programador-qa-con-experiencia-en-plataforma-empresarial-2348083",
+        "titulo": "Analista Programador QA con experiencia en",
+        "empresa": "Advise s.a.",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:43",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Analista Programador QA en modalidad híbrida en Santiago que podría interesar al candidato debido a su experiencia comprobada en testing automatizado end-to-end y de carga.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Selenium, Postman, SOAPUI, JMeter, Jira"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/qa-engineer-junior-3762054",
+        "titulo": "QA Engineer Junior",
+        "empresa": "Technology solutions",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:48",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de QA Engineer Junior en modalidad híbrida en Santiago que le podría interesar al candidato debido a su experiencia en testing automatizado, APIs y bases de datos.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Selenium"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-automatizador-semi-sr-3907691",
+        "titulo": "Analista QA Automatizador Semi Sr",
+        "empresa": "Technology solutions",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:51",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Sr'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-automatizador-web-mobile-3857784",
+        "titulo": "Analista QA Automatizador (Web/Mobile)",
+        "empresa": "Importante empresa del sector",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:45:56",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Selenium, Postman, JMeter, Oracle, Cucumber)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-funcional-junior-3718200",
+        "titulo": "Analista QA Funcional Junior",
+        "empresa": "Technology solutions",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:46:22",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Analista QA Funcional Junior en modalidad híbrida en Santiago que requiere 1 año de experiencia, compatible con el perfil de ingeniería del candidato.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Jira, Postman, Jmeter, Testlink, Oracle"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-automatizador-3848818",
+        "titulo": "ANALISTA QA AUTOMATIZADOR",
+        "empresa": "Importante empresa del sector",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:46:31",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Busca un Analista QA Automatizador en Santiago bajo modalidad híbrida, rol de ingeniería que puede interesar al candidato debido a su experiencia comprobada en testing automatizado.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Selenium, JMeter, Oracle, Testlink, Cucumber"
+        ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-funcional-junior-3725110",
+        "titulo": "ANALISTA QA FUNCIONAL JUNIOR",
+        "empresa": "Tecnología",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-24 17:46:39",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Analista QA Funcional Junior en Santiago en modalidad híbrida con 1 año de experiencia requerida, que podría interesarle al candidato por su experiencia en testing automatizado y backend.",
+        "avisos": [
+            "Hibrido en Santiago (Santiago): confirmar dias presenciales (maximo 2)",
+            "Tecnologias que no estan en tu CV: Jira, Postman, Jmeter, Testlink"
+        ]
     }
 ]
