@@ -51146,5 +51146,16 @@
         "avisos": [
             "Tecnologias que no estan en tu CV: Expo, GitFlow"
         ]
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-engineer-growth-experimentation-%E2%80%93-krak-at-kraken-4486954994",
+        "titulo": "Full Stack Engineer - Growth & Experimentation – Krak",
+        "empresa": "Kraken",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-25 07:41:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
     }
 ]
