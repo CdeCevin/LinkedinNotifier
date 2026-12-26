@@ -51157,5 +51157,49 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-sap-abap-consultant-at-infosys-4495702817",
+        "titulo": "Senior SAP ABAP Consultant",
+        "empresa": "Infosys",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-26 02:59:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-php-developer-symfony-codeigniter-remote-work-ref%23295920-at-bairesdev-4505499069",
+        "titulo": "Senior PHP Developer (Symfony & CodeIgniter) - Remote Work | REF#295920",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-26 02:59:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-java-developer-remote-work-ref%23312882-at-bairesdev-4505492631",
+        "titulo": "Full Stack Java Developer - Remote Work | REF#312882",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-26 02:59:42",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-developer-react-%2B-node-remote-work-ref%23313498-at-bairesdev-4505499126",
+        "titulo": "Full Stack Developer (React + Node) - Remote Work | REF#313498",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-26 02:59:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
     }
 ]
