@@ -51201,5 +51201,16 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482176708",
+        "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
+        "empresa": "FullStack",
+        "fuente": "LinkedIn",
+        "ubicacion": "Concepcion, Biobío Region, Chile",
+        "fecha": "2026-12-26 09:55:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Advanced English'"
     }
 ]
