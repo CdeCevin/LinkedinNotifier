@@ -51212,5 +51212,27 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Advanced English'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-movil-con-experiencia-flutter-remoto-3955081",
+        "titulo": "Programador móvil con experiencia flutter (remoto)",
+        "empresa": "Consitor reclutamiento",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-26 20:53:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Ingles Avanzado'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/gestor-marketplaces-3945478",
+        "titulo": "Gestor Marketplaces",
+        "empresa": "Neumaticos y servicios",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-26 20:53:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
