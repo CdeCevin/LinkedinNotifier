@@ -51300,5 +51300,27 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/software-engineer-at-pasito-4506631723",
+        "titulo": "Software Engineer",
+        "empresa": "Pasito",
+        "fuente": "LinkedIn",
+        "ubicacion": "La Granja, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-27 19:45:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-movil-con-2-anos-de-experiencia-flutter-remoto-3955081",
+        "titulo": "Programador móvil con 2 años de",
+        "empresa": "Consitor reclutamiento",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-27 19:45:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Ingles Avanzado'"
     }
 ]
