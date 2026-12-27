@@ -51234,5 +51234,71 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/devops-platform-engineer-seguridad-y-cumplimiento-videsk-santiago",
+        "titulo": "DevOps / Platform Engineer (Seguridad y Cumplimiento)",
+        "empresa": "Videsk",
+        "fuente": "Get on Board",
+        "ubicacion": "Híbrido - Chile",
+        "fecha": "2026-12-27 00:45:01",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Terraform, Pulumi, Google Cloud, SOC 2, Steampipe)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-instalador-de-camaras-de-seguridad-cctv-3-anos-de-experiencia-en-santiago-la-florida-4EEFD67F3C3B68A361373E686DCF3405",
+        "titulo": "Técnico instalador de cámaras de seguridad",
+        "empresa": "Branner Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - La Florida, R.Metropolitana",
+        "fecha": "2026-12-27 00:45:04",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-oem-reemplazo-quilicura-hibrido-quilicura-hibrido-en-santiago-nunoa-52F5E392862D1B2861373E686DCF3405",
+        "titulo": "Analista de Datos OEM Reemplazo  Quilicura (Híbrido)",
+        "empresa": "Esencial Consultores SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Ñuñoa, R.Metropolitana",
+        "fecha": "2026-12-27 00:45:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-qa-contacto-aemobileadaptativechromium-1798114974813-en-chile-chico-96F5F5D1A5EC42C761373E686DCF3405",
+        "titulo": "QA Contacto aemobileadaptativechromium 1798114974813",
+        "empresa": "CTBJ Company EN500",
+        "fuente": "Computrabajo",
+        "ubicacion": "Chile Chico, Aysén del Gral. C. Ibañez del Campo",
+        "fecha": "2026-12-27 00:45:08",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido fuera de la zona (Chile Chico)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-atencion-cliente-arauco-asistente-atencion-cliente-en-arauco-00CF2C5CAC93C2BB61373E686DCF3405",
+        "titulo": "Asistente Atención Cliente Arauco",
+        "empresa": "Avos Tech",
+        "fuente": "Computrabajo",
+        "ubicacion": "Arauco, Bíobío",
+        "fecha": "2026-12-27 00:45:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/whatsapp-business-busco-me-lo-automaticen-robotizar-3955108",
+        "titulo": "WHATSAPP Business, busco me lo AUTOMATICEN,",
+        "empresa": "Cherry chile importadora spa.",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-27 00:45:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
