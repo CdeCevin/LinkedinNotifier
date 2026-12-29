@@ -52190,5 +52190,115 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/principal-software-engineer-at-topsort-4506213563",
+        "titulo": "Principal Software Engineer",
+        "empresa": "Topsort",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-29 13:31:40",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Principal'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/developer-front-end-web-senior-at-tinet-s-a-4505829899",
+        "titulo": "Developer Front End Web Senior",
+        "empresa": "TINET S.A.",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-29 13:31:40",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/chief-software-engineer-vulnerability-and-threat-intelligence-at-epam-systems-4505876486",
+        "titulo": "Chief Software Engineer, Vulnerability and Threat Intelligence",
+        "empresa": "EPAM Systems",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-29 13:31:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/lead-software-engineer-vulnerability-and-threat-intelligence-at-epam-systems-4505874572",
+        "titulo": "Lead Software Engineer, Vulnerability and Threat Intelligence",
+        "empresa": "EPAM Systems",
+        "fuente": "LinkedIn",
+        "ubicacion": "Chile",
+        "fecha": "2026-12-29 13:31:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Lead'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/data-engineer-semi-senior-at-drimo-4505096163",
+        "titulo": "Data Engineer Semi Senior",
+        "empresa": "Drimo",
+        "fuente": "LinkedIn",
+        "ubicacion": "Las Condes, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-29 13:31:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Semi Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-dba-sql-server-administradora-de-bases-de-datos-hibrido-senior-hibrido-con-certificacion-en-santiago-vitacura-97B23F3DCEAF2D0B61373E686DCF3405",
+        "titulo": "DBA SQL Server Administrador/a de Bases de Datos (híbrido)",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+        "fecha": "2026-12-29 13:31:46",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-responsable-de-ti-y-sistemas-erp-business-central-con-experiencia-en-empresas-del-sector-industrial-en-santiago-centro-EA2ED5444F77801461373E686DCF3405",
+        "titulo": "Responsable de TI y Sistemas ERP Business Central con experiencia en empresas del sector industrial",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-29 13:31:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago Centro, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-gobernanza-de-datos-en-santiago-las-condes-D414CD9E54426A3961373E686DCF3405",
+        "titulo": "Jefe/a de Gobernanza de Datos",
+        "empresa": "NUEVA MASVIDA SA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-29 13:31:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Jefe'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/programador-a-de-mantenimiento-3956316",
+        "titulo": "PROGRAMADOR/A DE MANTENIMIENTO",
+        "empresa": "Importante empresa de transportes",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-29 13:31:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnico-on-site-3949251",
+        "titulo": "Técnico On Site",
+        "empresa": "Fcom spa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "La serena",
+        "fecha": "2026-12-29 13:31:49",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
