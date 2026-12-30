@@ -52590,5 +52590,126 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/especialista-de-ciberseguridad-senior-bci-per%C3%BA-at-banco-bci-4506822556",
+        "titulo": "Especialista de Ciberseguridad Senior - BCI Perú",
+        "empresa": "Banco Bci",
+        "fuente": "LinkedIn",
+        "ubicacion": "Lima, O'Higgins Region, Chile",
+        "fecha": "2026-12-30 03:32:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-de-procesos-bci-per%C3%BA-at-banco-bci-4506828220",
+        "titulo": "Analista de Procesos - BCI Perú",
+        "empresa": "Banco Bci",
+        "fuente": "LinkedIn",
+        "ubicacion": "Lima, O'Higgins Region, Chile",
+        "fecha": "2026-12-30 03:32:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/analista-de-ciberseguridad-vulnerabilidades-bci-per%C3%BA-at-banco-bci-4507092958",
+        "titulo": "Analista de Ciberseguridad/Vulnerabilidades - BCI Perú",
+        "empresa": "Banco Bci",
+        "fuente": "LinkedIn",
+        "ubicacion": "Lima, O'Higgins Region, Chile",
+        "fecha": "2026-12-30 03:32:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/devops-engineer-grupo-mariposa-remote-66af",
+        "titulo": "DevOps Engineer",
+        "empresa": "Grupo Mariposa",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-12-30 03:32:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Ingles conversacional'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-desarrollador-base-de-datos-en-santiago-providencia-92C24F16FDD5E4D761373E686DCF3405",
+        "titulo": "Práctica desarrollador base de datos",
+        "empresa": "Detacoop",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 03:32:13",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-java-aws-en-santiago-centro-131245838B67002C61373E686DCF3405",
+        "titulo": "Desarrollador Backend Java AWS",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2026-12-30 03:32:15",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-de-desarrollo-de-software-ia-y-programacion-infraestructura-en-santiago-providencia-75D2BAFE8A5EAFC761373E686DCF3405",
+        "titulo": "Práctica de desarrollo de software / IA y programación",
+        "empresa": "Detacoop",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 03:32:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-mecanicoa de camiones-rancagua-rancagua-en-rancagua-12536974A0F2236361373E686DCF3405",
+        "titulo": "Técnico mecánico(a) de Camiones / Rancagua",
+        "empresa": "Scania Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Rancagua, Libertador B. O Higgins",
+        "fecha": "2026-12-30 03:32:17",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practica-gobierno-de-datos-en-santiago-providencia-85F64E7C304C475561373E686DCF3405",
+        "titulo": "Práctica Gobierno de datos",
+        "empresa": "Detacoop",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 03:32:18",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Práctica'"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-backend-java-aws-3957022",
+        "titulo": "Desarrollador Backend Java AWS",
+        "empresa": "Kibernum",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-30 03:32:19",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 5+ años de experiencia"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-full-stack-typescript-producto-3957029",
+        "titulo": "Desarrollador Full-Stack TypeScript (producto)",
+        "empresa": "Metalkit",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-30 03:32:22",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Pide 4+ años de experiencia"
     }
 ]
