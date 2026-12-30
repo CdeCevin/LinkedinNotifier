@@ -52920,5 +52920,297 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-developer-angular-%2B-java-at-42labs-4506556027",
+        "titulo": "Full-Stack Developer (Angular + Java)",
+        "empresa": "42Labs",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-30 23:36:39",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Angular+17, Java, Spring Boot, Databricks)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/senior-software-engineer-at-banco-falabella-4507515570",
+        "titulo": "Senior Software Engineer",
+        "empresa": "Banco Falabella",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-30 23:36:57",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-fullstack-senior%21-%F0%9F%92%BB%F0%9F%8F%A6-at-apiux-tech-4495497794",
+        "titulo": "Desarrollador/a Fullstack Senior! 💻🏦",
+        "empresa": "Apiux Tech",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-30 23:37:07",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/desarrollador-a-full-stack-senior-at-chilecompra-4506578478",
+        "titulo": "Desarrollador(a) Full-Stack Senior",
+        "empresa": "ChileCompra",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-30 23:37:07",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-de-ia-coach-social-remote",
+        "titulo": "Desarrollador Full-Stack de IA",
+        "empresa": "Coach social",
+        "fuente": "Get on Board",
+        "ubicacion": "Remoto - Remote",
+        "fecha": "2026-12-30 23:37:26",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Full-Stack de IA en remoto para construir y evolucionar plataformas web y CRMs, interesante para el candidato por su experiencia en desarrollo backend, APIs, IA y arquitecturas resilientes.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: n8n, Make, Funnel Center"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-backend-java-1721-en-santiago-providencia-80A5620F4A99FF4161373E686DCF3405",
+        "titulo": "Desarrollador/a Backend Java 17/21",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 23:37:57",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Java 17/21, Spring Boot 3.x, SOAP, SQL Server, AWS)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladores-full-stack-senior-experiencia-en-java-y-php-en-santiago-las-condes-0F44CE5A7F4732EB61373E686DCF3405",
+        "titulo": "Desarrolladores Full Stack Senior",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:00",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Senior'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-programador-phpjava-en-santiago-las-condes-5A651A3F9017795861373E686DCF3405",
+        "titulo": "Analista Programador PHP/Java",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:02",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (PHP, Laravel, Symfony, Docker, AWS)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-programador-tronadura-antofagasta-7x7-en-antofagasta-A169D2DA9CE2E4DC61373E686DCF3405",
+        "titulo": "Ingeniero programador tronadura",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-30 23:38:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Antofagasta, Antofagasta)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-uxui-en-santiago-las-condes-4E6BBF034E1D156F61373E686DCF3405",
+        "titulo": "Diseñador UX/UI",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-en-informatica-o-tecnologoa-en-informatica-biomedica-en-puerto-montt-52495C25F852125461373E686DCF3405",
+        "titulo": "Ingeniero/a en Informática o Tecnólogo/a en Informática Biomédica",
+        "empresa": "Progestion Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Puerto Montt, Los Lagos",
+        "fecha": "2026-12-30 23:38:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Puerto Montt, Los Lagos)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-electromecanico-automatizacion-y-control-electronico-en-santiago-macul-1AD127247298BBBA61373E686DCF3405",
+        "titulo": "Electromecánico Automatización y Control",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Macul, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:05",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Macul, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-informatico-en-terreno-movilizacion-propia-y-pago-por-servicio-en-santiago-independencia-376EAD871DA5B41A61373E686DCF3405",
+        "titulo": "Técnico informático en terreno",
+        "empresa": "Tecservicio",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Independencia, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:06",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Independencia, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-infraestructura-cloud-y-ciberseguridad-en-santiago-las-condes-EBAAFAFF97E0FCC361373E686DCF3405",
+        "titulo": "Ingeniero Infraestructura Cloud y Ciberseguridad",
+        "empresa": "Abenis",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:11",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-engineer-azure-y-power-bi-en-santiago-providencia-4955FF0FCD922C2361373E686DCF3405",
+        "titulo": "Data Engineer – Azure y Power BI",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:15",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido con 3 dias presenciales en Santiago",
+        "avisos": [
+            "Piden 3 años de experiencia"
+        ]
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-control-y-gestion-ti-en-santiago-providencia-B9A0924D53F69EB961373E686DCF3405",
+        "titulo": "Analista de Control y Gestión TI",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:23",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "No es un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-monitoreo-ti-continuidad-operacional-las-condes-en-santiago-las-condes-CBB5976F12A10AB361373E686DCF3405",
+        "titulo": "Analista de Monitoreo TI / Continuidad OperacionaL",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Las condes, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Las condes, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-especialista-junior-senior-proyectos-mineros-zona-norte-en-santiago-providencia-92AC1E4FFF32340C61373E686DCF3405",
+        "titulo": "Técnico Especialista Junior / Senior",
+        "empresa": "Act S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-ti-conectividad-y-redes-pudahuel-enea-en-santiago-pudahuel-85CCFE8355BA70FC61373E686DCF3405",
+        "titulo": "Técnico de Soporte TI, conectividad y redes",
+        "empresa": "Importadora Alsacia",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Pudahuel, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado por palabra clave estatica: 'Soporte'"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-reportabilidad-quimico-metalurgico-en-antofagasta-224C55D0C25326A861373E686DCF3405",
+        "titulo": "Técnico de reportabilidad Químico Metalúrgico",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Antofagasta, Antofagasta",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativoa-en-santiago-providencia-AAEDFD846DF7351D61373E686DCF3405",
+        "titulo": "Asistente Administrativo/a",
+        "empresa": "GRUPO SMS CHILE SPA",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-instalado-4x4-rotativo-dianoche-mall-plaza-alameda-estacion-central-en-santiago-estacion-central-F6703E34CDF87D3F61373E686DCF3405",
+        "titulo": "Supervisor Instalado 4x4 rotativo Día/Noche Mall Plaza Alameda",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Estación Central, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-trainee-especialista-en-inteligencia-artificial-ia-huechuraba-en-santiago-huechuraba-9178910D606E3BB461373E686DCF3405",
+        "titulo": "Trainee Especialista en Inteligencia Artificial (IA)",
+        "empresa": "ISS CHILE",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Huechuraba, R.Metropolitana",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Huechuraba, R.Metropolitana)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/lider-de-procesos-y-transformacion-digital-talca-3957342",
+        "titulo": "Líder de Procesos y Transformación Digital",
+        "empresa": "Galilea.sa",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Talca",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/operario-piezas-computacionales-quilicura-3903311",
+        "titulo": "Operario Piezas Computacionales - QUILICURA",
+        "empresa": "Empresa de residuos",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/product-owner-senior-ingles-avanzado-retail-e-commerce-productos-digitales-3431559",
+        "titulo": "Product Owner Senior Ingles avanzado –",
+        "empresa": "Haibu solutions",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2026-12-30 23:38:27",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
