@@ -53234,5 +53234,19 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Santiago - Providencia, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/%F0%9F%9A%80-desarrollador-a-backend-java-17-21-at-kibernum-4505398392",
+        "titulo": "🚀 Desarrollador/a Backend Java 17/21",
+        "empresa": "Kibernum",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago, Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-31 10:50:50",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Hibrido con 3 dias presenciales en Santiago",
+        "avisos": [
+            "Piden 3 años de experiencia"
+        ]
     }
 ]
