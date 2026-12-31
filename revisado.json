@@ -53212,5 +53212,27 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.linkedin.com/jobs/view/full-stack-engineer-python-vue-js-remote-work-ref%23301723-at-bairesdev-4489657862",
+        "titulo": "Full Stack Engineer (Python & Vue.js) - Remote Work | REF#301723",
+        "empresa": "BairesDev",
+        "fuente": "LinkedIn",
+        "ubicacion": "Santiago Metropolitan Region, Chile",
+        "fecha": "2026-12-31 01:44:31",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: la oferta esta escrita en ingles"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administradora-de-base-de-datos-dba-sql-server-en-santiago-providencia-28769C5DF67BDD4761373E686DCF3405",
+        "titulo": "Administrador/a de Base de Datos (DBA SQL Server)",
+        "empresa": "Empresa confidencial",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago - Providencia, R.Metropolitana",
+        "fecha": "2026-12-31 01:44:32",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago - Providencia, R.Metropolitana)"
     }
 ]
