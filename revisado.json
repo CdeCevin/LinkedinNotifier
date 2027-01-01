@@ -53546,5 +53546,71 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-electronico-con-experiencia-en-automatizacion-san-bernardo-en-san-bernardo-3678DD1352CF495C61373E686DCF3405",
+        "titulo": "Electrónico con experiencia en automatización",
+        "empresa": "Adecco Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "San Bernardo, R.Metropolitana",
+        "fecha": "2027-01-01 00:32:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (San Bernardo, R.Metropolitana)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-bodega-constructora-en-concepcion-A19F9E56BE8C9DDE61373E686DCF3405",
+        "titulo": "Jefe Bodega",
+        "empresa": "INMOBILIARIA AITUE S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Concepción, Bíobío",
+        "fecha": "2027-01-01 00:32:41",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-datos-azure-etl-power-bi-en-santiago-centro-647ED590213C330D61373E686DCF3405",
+        "titulo": "Ingeniero de datos Azure ETL Power Bi",
+        "empresa": "Ingenieria informatica Kibernum S.A.",
+        "fuente": "Computrabajo",
+        "ubicacion": "Santiago Centro, R.Metropolitana",
+        "fecha": "2027-01-01 00:32:43",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (Azure Data Factory, SSIS, Azure SQL, Azure Synapse, Microsoft Fabric)"
+    },
+    {
+        "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-monitor-de-calidad-valdivia-en-valdivia-6EF8CBD875CD0DE061373E686DCF3405",
+        "titulo": "Monitor de Calidad",
+        "empresa": "Manpower Chile",
+        "fuente": "Computrabajo",
+        "ubicacion": "Valdivia, Los Ríos",
+        "fecha": "2027-01-01 00:32:44",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-fullstack-3958089",
+        "titulo": "Desarrollador Fullstack",
+        "empresa": "It hunters",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-01 00:32:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: Presencial fuera de la zona (Santiago)"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/lider-tecnico-3958086",
+        "titulo": "Líder Técnico",
+        "empresa": "It hunters",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-01 00:32:45",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
