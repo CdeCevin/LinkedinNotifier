@@ -53612,5 +53612,38 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/implementador-lis-3957849",
+        "titulo": "Implementador LIS",
+        "empresa": "Ps grupo",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-01 17:23:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/jefe-de-proyectos-tecnologicos-senior-3958088",
+        "titulo": "Jefe de Proyectos Tecnológicos Senior",
+        "empresa": "It hunters",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-01 17:23:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/tecnico-especialista-en-redes-y-telecomunicaciones-3957829",
+        "titulo": "Técnico Especialista en Redes y Telecomunicaciones",
+        "empresa": "Consultora de soluciones tecnológicas..",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-01 17:23:59",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
     }
 ]
