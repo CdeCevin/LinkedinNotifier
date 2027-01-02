@@ -53645,5 +53645,19 @@
         "calza": false,
         "nivel": "descartado",
         "motivo": "Descartado: el titulo no corresponde a un cargo de desarrollo"
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/desarrollador-a-python-full-stack-y-automatizacion-part-time-3958098",
+        "titulo": "Desarrollador/a Python Full-Stack y Automatización (part-time)",
+        "empresa": "Ofertalista",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-02 00:43:13",
+        "calza": true,
+        "nivel": "match",
+        "motivo": "Cargo de Desarrollador Python Full-Stack y Automatización part-time, atractivo para el candidato por su fuerte enfoque en backend, IA, scraping y automatización.",
+        "avisos": [
+            "Tecnologias que no estan en tu CV: PyMuPDF, python-docx, openpyxl, OCR local, Claude / DeepSeek / OpenRouter"
+        ]
     }
 ]
