@@ -53659,5 +53659,16 @@
         "avisos": [
             "Tecnologias que no estan en tu CV: PyMuPDF, python-docx, openpyxl, OCR local, Claude / DeepSeek / OpenRouter"
         ]
+    },
+    {
+        "url": "https://www.chiletrabajos.cl/trabajo/buscamos-especialista-en-desarrollo-web-y-visor-3d-interactivo-gltf-glb-10-3958111",
+        "titulo": "BUSCAMOS ESPECIALISTA EN DESARROLLO WEB Y",
+        "empresa": "Nexum consultores limitada",
+        "fuente": "Chiletrabajos",
+        "ubicacion": "Santiago",
+        "fecha": "2027-01-02 07:45:35",
+        "calza": false,
+        "nivel": "descartado",
+        "motivo": "El stack principal no es compatible (WordPress, Three.js, model-viewer, glTF / GLB)"
     }
 ]
